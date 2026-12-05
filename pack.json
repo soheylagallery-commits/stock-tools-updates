@@ -1,89 +1,106 @@
 {
  "kind": "stock-prompt-pack",
  "version": 1,
- "created_at": "2026-11-08T19:09:01.000000Z",
+ "created_at": "2026-12-05T13:58:41Z",
  "insight": {
   "adobe_trends_year": 2026,
-  "created_at": "2026-11-02",
-  "month": "2026-11",
+  "created_at": "2026-12-05",
+  "month": "2026-12",
   "ranking": [
    {
     "audience": "ecommerce",
     "score": 5,
-    "why_fa": "Shops need seasonal backgrounds and product scenes for Valentine’s Day, Ramadan and Nowruz."
+    "why_fa": "Shops prepare Ramadan, Eid, Women's Day, Easter and spring sale banners and need plain podiums and blank packaging mockups."
    },
    {
     "audience": "food",
     "score": 5,
-    "why_fa": "Ramadan and iftar, Easter and Valentine’s dinners: restaurants and food brands are already looking for menu and ad photos."
-   },
-   {
-    "audience": "b2b",
-    "score": 4,
-    "why_fa": "Tax and accounting season, spring renovation season and green logistics."
+    "why_fa": "Iftar, Eid, Maslenitsa, Nowruz and Easter meals all fall in February to April, and more families celebrate at home."
    },
    {
     "audience": "realestate",
-    "score": 4,
-    "why_fa": "Spring is the peak for buying, selling and moving home and for redecorating."
+    "score": 5,
+    "why_fa": "March and April are the busiest months for listings, moving and spring home renovation."
    },
    {
     "audience": "marketing",
     "score": 4,
-    "why_fa": "Spring and Valentine’s campaigns; the Connectioneering trend (real moments between people) is popular."
+    "why_fa": "Agencies build spring, Ramadan and Women's Day campaigns and want warm, human-made looking concept images."
+   },
+   {
+    "audience": "b2b",
+    "score": 4,
+    "why_fa": "Spring renovation and supply work keep business buyers active, and buyers now prefer everyday work settings over desk scenes."
    },
    {
     "audience": "design",
     "score": 4,
-    "why_fa": "Seasonal spring and Ramadan backgrounds for social media templates."
-   },
-   {
-    "audience": "travel",
-    "score": 3,
-    "why_fa": "Bookings for spring and summer trips start early in the year."
+    "why_fa": "Grainy print, soft clay and pastel textures are rising design styles for 2027 templates and social posts."
    },
    {
     "audience": "health",
     "score": 3,
-    "why_fa": "Health and wellness always sells, but competition is also high."
+    "why_fa": "Spring wellness and allergy season help, but the topic is crowded."
+   },
+   {
+    "audience": "travel",
+    "score": 3,
+    "why_fa": "Spring and Eid holiday trips are booked early, but generic scenes compete heavily."
    },
    {
     "audience": "content",
     "score": 3,
-    "why_fa": "Articles on taxes, money and planning for the new year."
+    "why_fa": "Blogs need concept images for taxes, budgeting and spring planning."
    },
    {
     "audience": "education",
     "score": 3,
-    "why_fa": "Spring exam season and enrolment in online courses."
+    "why_fa": "Spring exam and course enrolment season brings steady but modest demand."
+   },
+   {
+    "audience": "general",
+    "score": 2,
+    "why_fa": "Broad mixed images face the most competition; focused niches sell better this season."
    }
   ],
-  "season_fa": "This month we work for the February–April 2027 season: Valentine’s Day, Ramadan, Nowruz, Easter, tax season and the spring renovation and moving season.",
+  "season_fa": "This month we work for February to April 2027, centered on March: Ramadan from about 8 February and Eid al-Fitr (about 9 to 10 March), Brazilian Carnival in early February, Maslenitsa, Women's Day (8 March), Nowruz (20 to 21 March), Easter (28 March), spring cleaning, gardening, moving season and tax season.",
   "sources": [
    {
-    "title": "Adobe: Create what's in demand",
+    "title": "Adobe: Innovation and authenticity, 2026 Creative Trends forecast",
+    "url": "https://business.adobe.com/resources/creative-trends-report.html"
+   },
+   {
+    "title": "Adobe Stock: Create what's in demand",
     "url": "https://helpx.adobe.com/stock/contributor/help/artist-hub-migration/creat-what-s-in-demand.html"
    },
    {
-    "title": "Adobe 2026 Creative Trends",
-    "url": "https://blog.adobe.com/en/publish/2026/01/08/how-creators-leveraging-adobe-2026-creative-trends"
+    "title": "Getty Images: 2026 Creative Trends mid-year check-in",
+    "url": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in"
    },
    {
-    "title": "Adobe forecasts creative trends for 2026 (release timing)",
-    "url": "https://ppc.land/adobe-forecasts-four-creative-trends-shaping-2026-advertising-campaigns/"
+    "title": "Creative Boom: Stocksy 2027 Visual Insights Report",
+    "url": "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont/"
    },
    {
-    "title": "Best Selling Stock Photos in 2026",
-    "url": "https://autokeyworder.com/blog/best-selling-stock-photos-2026/"
+    "title": "Thrive: Graphic design trends 2027",
+    "url": "https://thriveweb.com.au/blog/graphic-design-trends-2027/"
    },
    {
-    "title": "Top Adobe Stock trending keywords of 2026",
-    "url": "https://cyberstock.lol/blog/stop-shooting-blind-the-top-adobe-stock-trending-keywords-of-2026"
+    "title": "Khaleej Times: Ramadan 2027, shoppers set to plan earlier and celebrate more at home",
+    "url": "https://www.khaleejtimes.com/ramadan-2027-uae-shoppers-set-to-plan-earlier-and-celebrate-more-at-home"
+   },
+   {
+    "title": "Office Holidays: National holidays in Turkiye in 2027",
+    "url": "https://www.officeholidays.com/countries/turkey/2027"
+   },
+   {
+    "title": "Xpiks: High-barrier niches on microstocks",
+    "url": "https://xpiksapp-website.pages.dev/blog/high-barrier-niches-on-microstocks/"
    }
   ]
  },
  "trends": {
-  "checked_at": "2026-11-02",
+  "checked_at": "2026-12-05",
   "released": "2025-12",
   "source_url": "https://blog.adobe.com/en/publish/2026/01/08/how-creators-leveraging-adobe-2026-creative-trends",
   "trends": [
@@ -108,825 +125,3653 @@
  },
  "reports": [
   {
-   "audience": "b2b",
-   "created_at": "2026-11-02",
-   "ideas": [
-    {
-     "idea_fa": "Key cutting workshop and key duplicating machine",
-     "prompts": [
-      {
-       "note": "Check that the key teeth are not irregular or melted.",
-       "prompt": "Brass and nickel key blanks fanned out beside a single freshly cut key on a pale grey concrete slab, soft overhead softbox light, 100mm macro lens, crisp brushed metal texture with fine filing marks, calm minimal mood, wide empty space on the right",
-       "shot": "Clean product"
-      },
-      {
-       "note": "Check the machine parts and clamps for illogical shapes.",
-       "prompt": "Compact key duplicating machine on a worn wooden workbench in a small locksmith workshop, fine metal shavings around the clamp, warm tungsten desk lamp, 35mm lens at a low three-quarter angle, rows of blank hooks on a pegboard behind, cozy craftsman mood, empty wall space at top",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "The background person’s face must stay blurred; check the hands.",
-       "prompt": "Small locksmith service counter seen from the customer side, glass tray of unbranded padlocks and door cylinders in sharp focus, a middle-aged craftsman softly blurred working at the back bench, cool morning daylight, 50mm lens, teal and steel palette, open space on the left",
-       "shot": "Person in the background"
-      }
-     ],
-     "why_fa": "Small businesses and local service trades are under-supplied B2B topics, and early in the year, as offices and tenants move, demand for keys and lock changes rises; this niche is different from last month’s ideas (shops and installation)."
-    },
-    {
-     "idea_fa": "Catering kitchen preparing iftar boxes",
-     "prompts": [
-      {
-       "note": "No labels or writing should appear on the boxes; check the rice grains.",
-       "prompt": "Stainless steel prep line in a commercial catering kitchen at dusk, rows of open kraft meal boxes filled with dates, rice and grilled vegetables, warm amber pendant light against blue window light, 35mm lens at a high side angle, gentle steam, empty counter space at front",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "Check that the dates and the bread shapes are not repeated copies.",
-       "prompt": "Top-down flat lay of a single kraft iftar box with dates, a small bowl of lentil soup, flatbread and sliced cucumber on a dark walnut table, soft window light from the left, 50mm lens, rich earthy palette, wide empty space at the bottom",
-       "shot": "Flat lay"
-      },
-      {
-       "note": "People must be blurred and in profile; check the limbs.",
-       "prompt": "Wide view of a modern catering kitchen preparing evening orders, stacked insulated delivery bags on a steel shelf, two cooks in white aprons softly blurred in the background, cool fluorescent mixed with warm sunset glow, 24mm lens, clean professional mood, open ceiling space for copy",
-       "shot": "Wide view of the place"
-      }
-     ],
-     "why_fa": "Ramadan 2027 starts around 8 February, and restaurants, caterers and companies need pictures for corporate iftars and food-service ads; last month we only had gift boxes."
-    },
-    {
-     "idea_fa": "Print and packaging workshop for red-and-gold Lunar New Year",
-     "prompts": [
-      {
-       "note": "The gold pattern must not look like Chinese characters or writing.",
-       "prompt": "Extreme close-up of embossed red gift box paper with a gold foil pattern of abstract clouds, fine paper fibers and a slight foil sheen, raking side light, 100mm macro lens, rich crimson and gold palette, soft focus edge with empty area at top",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "Check box corners and edges for warping and merging.",
-       "prompt": "Stacks of blank red gift boxes and folded gold-trimmed sleeves on a packing table in a small print and packaging workshop, a large cutting machine behind, bright cool daylight from tall windows, 35mm lens eye-level, organized busy mood, empty wall space on the left",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "Check the leaves and the ribbon knot at 100% zoom.",
-       "prompt": "Single matte red gift box with a gold ribbon and a sprig of mandarin leaves on a seamless warm ivory background, soft diffused studio light, 85mm lens slightly from above, elegant festive mood, generous empty space on the right for a headline",
-       "shot": "Clean product"
-      }
-     ],
-     "why_fa": "Lunar New Year 2027 is around 6 February, and brands and shops look for packaging and seasonal production pictures from December and January; behind-the-scenes production is less supplied than the usual decorations."
-    },
-    {
-     "idea_fa": "Home health care for older adults",
-     "prompts": [
-      {
-       "note": "The blood pressure monitor screen must be blank, with no fake numbers or writing.",
-       "prompt": "Neat home care kit on a light oak side table, unbranded blood pressure monitor, weekly pill organizer, reading glasses and a glass of water, soft morning window light, 50mm lens at a slight high angle, calm reassuring pastel blue palette, empty space on the left",
-       "shot": "Clean product"
-      },
-      {
-       "note": "Check faces and hands; people should look natural and be in profile.",
-       "prompt": "Bright living room with a home care nurse in a teal uniform seen from the side, gently adjusting a cushion for an elderly woman in an armchair, both in soft focus behind a sharp medical bag on the table, warm daylight, 85mm lens, caring mood, open space at top",
-       "shot": "Person in the background"
-      },
-      {
-       "note": "",
-       "prompt": "A sturdy wooden walking cane leaning against a sunny window beside a potted lemon tree and a folded wool blanket, quiet independent living concept, golden afternoon light with long shadows, 35mm lens, warm cream and green palette, wide empty wall space on the right",
-       "shot": "Conceptual"
-      }
-     ],
-     "why_fa": "The silver economy is under-supplied according to 2026 keyword reports, and insurance, health and home-care companies are steady buyers of this topic."
-    },
-    {
-     "idea_fa": "Installing a heat pump and low-carbon heating in winter",
-     "prompts": [
-      {
-       "note": "Check fan blades and copper pipes for illogical joints.",
-       "prompt": "Outdoor heat pump unit being installed beside a brick wall of a small office building on a frosty winter morning, copper pipes and insulation foam visible, a technician in a navy jacket seen from behind, cold blue light, 35mm lens, practical mood, empty sky space at top",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "",
-       "prompt": "Close-up of frosted aluminum heat exchanger fins with tiny ice crystals and a copper pipe joint, low side light catching the texture, 100mm macro lens, crisp silver and copper palette, shallow depth of field with a soft empty area on the left",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "No writing or labels should appear on the units; check the pipe lines.",
-       "prompt": "Clean plant room in a commercial building with a row of matte white heat pumps, insulated pipes in tidy runs and a polished concrete floor, even daylight from a high window, 24mm lens symmetrical view, quiet efficient mood, open floor space at the bottom",
-       "shot": "Wide view of the place"
-      }
-     ],
-     "why_fa": "February is the peak of heating season, and sustainable technology (smart grid, clean energy) is one of the main demand waves of 2026; utilities and energy companies need real installation pictures."
-    },
-    {
-     "idea_fa": "Indoor vertical farm and urban agriculture",
-     "prompts": [
-      {
-       "note": "Leaves in the far rows must not melt into a repeated texture.",
-       "prompt": "Long aisle of a vertical farm with stacked trays of lettuce and basil under soft pink-white grow light, white metal racks and a clean epoxy floor, 24mm lens central perspective, fresh green and soft magenta palette, calm futuristic mood, empty ceiling space",
-       "shot": "Wide view of the place"
-      },
-      {
-       "note": "",
-       "prompt": "Macro view of young lettuce roots hanging in clear water below a white foam tray, fine root hairs and tiny bubbles, cool side light, 100mm macro lens, clean aqua and white palette, dark empty background on the right",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "Check the face and hands of the background person.",
-       "prompt": "Crate of freshly harvested microgreens on a stainless steel packing table in an indoor farm, a young grower in a grey apron softly blurred checking racks behind, neutral daylight-balanced light, 50mm lens at table height, honest workday mood, open space at top left",
-       "shot": "Person in the background"
-      }
-     ],
-     "why_fa": "Urban farming and food security are 2026 sustainability keywords, and in winter, when outdoor growing is low, agritech and food supply-chain companies look for these pictures."
-    },
-    {
-     "idea_fa": "Biodegradable packaging for online shops",
-     "prompts": [
-      {
-       "note": "No writing or fake recycling symbols on the cardboard.",
-       "prompt": "Set of molded pulp packaging inserts and a natural cardboard mailer box arranged on a seamless sage green background, soft even studio light, 85mm lens slightly from above, matte fibrous texture, eco minimal mood, generous empty space on the left",
-       "shot": "Clean product"
-      },
-      {
-       "note": "",
-       "prompt": "Macro of mushroom mycelium packaging material broken in half, showing white fibrous strands and a rough organic edge, warm raking light, 100mm macro lens, earthy beige and white palette, shallow depth of field with a soft empty background at top",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "No writing should appear on the paper label.",
-       "prompt": "Flat lay of compostable packaging samples on a light birch plywood table, paper tape roll, honeycomb paper wrap, cornstarch filler peanuts and a seed paper tag, soft overcast window light, 35mm lens top-down, natural neutral palette, wide empty space at bottom right",
-       "shot": "Flat lay"
-      }
-     ],
-     "why_fa": "Biodegradable packaging and the circular economy are on the 2026 sustainability keyword list; this idea focuses on the packaging material itself, not on packing orders at home as last month."
-    },
-    {
-     "idea_fa": "A realistic data centre: cooling and maintenance",
-     "prompts": [
-      {
-       "note": "Check pipe joints for illogical shapes.",
-       "prompt": "Close-up of insulated liquid cooling pipes and stainless quick-connect fittings behind a server rack, slight condensation and brushed metal texture, neutral white work light, 100mm macro lens, cool grey and blue palette, soft blurred empty background on the right",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "Cables must not be tangled or melted; check the person’s profile.",
-       "prompt": "Data center maintenance aisle with an open rack door, neatly bundled grey and blue cables and a tool cart, a technician in a high visibility vest seen from the side at the far end, even overhead white light, 35mm lens, practical calm mood, empty floor space at front",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "No signs or writing should appear on the building.",
-       "prompt": "Exterior of a modern data center campus at overcast dawn, low concrete buildings, rows of rooftop cooling units and a small solar array, wet asphalt reflections, 24mm lens wide angle, muted steel and slate palette, large empty sky for copy",
-       "shot": "Wide view of the place"
-      }
-     ],
-     "why_fa": "AI has raised demand for infrastructure and energy pictures, but glowing neon tech images are saturated; the realistic, industrial version in natural light is still under-supplied."
-    },
-    {
-     "idea_fa": "Wholesale flower supply chain before Valentine’s Day",
-     "prompts": [
-      {
-       "note": "Flowers in the back rows must not turn into a repeated texture.",
-       "prompt": "Wholesale flower cold room filled with tall buckets of red and blush roses, tulips and eucalyptus, metal racks and a concrete floor with a drain, cool blue refrigerated light, 24mm lens at hip height, fresh busy mood, empty space at top",
-       "shot": "Wide view of the place"
-      },
-      {
-       "note": "",
-       "prompt": "Bundle of long-stem red roses wrapped in plain kraft paper and twine lying on a pale grey steel table, soft diffused overhead light, 85mm lens at a low angle, clean commercial mood, wide empty background on the right",
-       "shot": "Clean product"
-      },
-      {
-       "note": "No writing on the boxes; check the person’s limbs.",
-       "prompt": "Corrugated flower shipping boxes stacked on a pallet at a loading dock at early morning, a florist worker in a beanie pushing a trolley softly blurred behind, warm sunrise light through the open dock door, 35mm lens, bustling seasonal mood, open space on the left",
-       "shot": "Person in the background"
-      }
-     ],
-     "why_fa": "Valentine’s Day, 14 February, is the year’s peak for wholesale florists and cold-chain logistics; the B2B angle means warehouse and transport, not the usual hearts and gifts."
-    },
-    {
-     "idea_fa": "Interior design material library and samples",
-     "prompts": [
-      {
-       "note": "",
-       "prompt": "Top-down flat lay of interior material samples, terrazzo tile, oak veneer, travertine, boucle fabric swatch and brushed brass chip on a warm linen board, soft north window light, 50mm lens, earthy terracotta and sand palette, empty space at top left",
-       "shot": "Flat lay"
-      },
-      {
-       "note": "",
-       "prompt": "Macro of a folded boucle fabric swatch resting on a polished travertine sample, visible loops of yarn and natural stone pores, warm low side light, 100mm macro lens, cream and stone palette, shallow focus with empty soft background at bottom",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "No fake writing on boxes and shelves.",
-       "prompt": "Quiet material library in an architecture studio, tall birch shelves of plain unmarked sample boxes, a large worktable with fabric and stone swatches, bright diffused daylight from a skylight, 24mm lens, calm creative mood, open wall space on the right",
-       "shot": "Wide view of the place"
-      }
-     ],
-     "why_fa": "Adobe’s 2026 “All the feels” trend stresses sensory, detailed pictures; architecture, interior design and materials companies need these textures for catalogues and renovation-season ads."
-    },
-    {
-     "idea_fa": "Local handmade tile and ceramics workshop",
-     "prompts": [
-      {
-       "note": "The tile pattern must not look like letters or a specific symbol.",
-       "prompt": "Rows of freshly glazed handmade tiles in deep cobalt and turquoise drying on wooden racks in a small ceramic workshop, kiln door slightly open in the background, warm afternoon sun through a dusty window, 35mm lens, artisanal mood, empty wall space at top",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "",
-       "prompt": "Close-up of a single handmade tile edge with crackled glaze, tiny pinholes and a chalky unglazed rim, raking side light, 100mm macro lens, cobalt and off-white palette, soft blurred workshop background with empty space on the right",
-       "shot": "Material close-up"
-      },
-      {
-       "note": "The craftsperson’s face and hands should be blurred; check the limbs.",
-       "prompt": "Stack of packed tile boxes tied with cotton string on a workshop floor ready for delivery, a ceramic artisan in a clay-stained apron softly blurred at the wheel behind, warm earthy light, 50mm lens at low angle, honest small-business mood, open space on the left",
-       "shot": "Person in the background"
-      }
-     ],
-     "why_fa": "Adobe’s 2026 “Local flavours” trend focuses on local makers and producers, and brands and building projects look for authentic, unposed production pictures."
-    },
-    {
-     "idea_fa": "Getting commercial buildings ready for winter storms and frost",
-     "prompts": [
-      {
-       "note": "Check pipe joints and the insulation tape.",
-       "prompt": "Copper water pipes being wrapped with grey foam insulation in a basement utility room of a commercial building, a utility work lamp casting warm light, 35mm lens at a low angle, concrete wall with fine dust, practical preventive mood, empty wall space at top",
-       "shot": "In the workplace"
-      },
-      {
-       "note": "No signs or writing should appear on the building.",
-       "prompt": "Small office building parking lot after overnight snowfall, a compact snow plow clearing a path near the entrance, salt-spread wet asphalt, soft overcast morning light, 24mm lens elevated view, cold white and slate palette, large empty snowy area at bottom",
-       "shot": "Wide view of the place"
-      },
-      {
-       "note": "No writing or strange buttons on the radio and torch.",
-       "prompt": "Sturdy red emergency storm kit bag open on a steel shelf in a facility storeroom, flashlight, folded thermal blankets, coil of rope and a portable radio, cool blue window light from a winter storm, 50mm lens, prepared resilient mood, empty space on the right",
-       "shot": "Conceptual"
-      }
-     ],
-     "why_fa": "Climate adaptation is a 2026 sustainability keyword, and in February facility managers, insurers and contractors need pictures of insulation, snow clearing and damage prevention."
-    }
-   ],
-   "month": "2026-11",
-   "sources": [
-    {
-     "title": "Creative Bloq: 4 creative trends for 2026, according to Adobe",
-     "url": "https://www.creativebloq.com/creative-inspiration/4-creative-trends-for-2026-according-to-adobe"
-    },
-    {
-     "title": "Top Adobe Stock trending keywords of 2026",
-     "url": "https://cyberstock.lol/blog/stop-shooting-blind-the-top-adobe-stock-trending-keywords-of-2026"
-    },
-    {
-     "title": "Best selling stock photos 2026 (incl. Adobe 3-month seasonal advice)",
-     "url": "https://autokeyworder.com/blog/best-selling-stock-photos-2026"
-    },
-    {
-     "title": "Adobe Stock rejection reasons and saturated categories",
-     "url": "https://autokeyworder.com/blog/adobe-stock-rejection-reasons"
-    },
-    {
-     "title": "When is Ramadan 2027? Monday, February 8",
-     "url": "https://outside.so/when-is/when-is-ramadan-2027"
-    },
-    {
-     "title": "Ramadan 2027 dates (Gulf News)",
-     "url": "https://gulfnews.com/uae/ramadan/when-is-ramadan-2027-the-expected-date-moon-sighting-and-eid-explained-1.500630523"
-    }
-   ],
-   "summary_fa": "Adobe recommends uploading seasonal content about 3 months early, so this month targets February 2027: Lunar New Year (about 6 February), the start of Ramadan (about 8 February), Valentine’s Day and the peak of heating and frost season. 2026 trends that are still under-supplied: sustainable technology (energy, biodegradable packaging, urban farming), the silver economy, and Adobe’s “All the feels” (texture and sensory detail) and “Local flavours” (local makers). Buyers prefer a real, slightly imperfect look to glossy artificial AI. Avoid saturated topics: generic office meetings, neon tech, abstract charts and data, spring blossom and the default AI face; send at most 3 different versions of each idea in one batch.",
-   "title_fa": "November 2026 report — for February and early March 2027 sales"
-  },
-  {
    "audience": "ecommerce",
-   "created_at": "2026-11-02",
+   "created_at": "2026-12-01",
    "ideas": [
     {
-     "idea_fa": "Empty plaster podium for Valentine’s skincare products",
+     "idea_fa": "Pastel Easter product podium with matte eggs",
      "prompts": [
       {
-       "note": "Check that the podium edge is smooth and round and the petals look natural.",
-       "prompt": "Empty round plaster podium in dusty rose on a blush seamless backdrop, a few dried red rose petals scattered at its base, soft diffused window light from the left, 85mm lens at eye level, matte chalky texture, romantic calm mood, generous empty space above the podium",
-       "shot": "Empty product podium"
+       "note": "Count the eggs: exactly three, smooth and unmarked.",
+       "prompt": "A round sage green plaster podium with three matte pastel eggs at its base, the podium top left empty for a product. Captured with an 85mm lens at eye level under soft diffused studio light from the left, sage green, cream and soft yellow palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Check droppers and bottle caps for strange shapes.",
-       "prompt": "Two blank frosted glass serum bottles with rose gold caps on a cream linen cloth beside a small bunch of dried baby roses and a satin ribbon, warm late afternoon sunlight with soft shadows, 50mm lens three-quarter angle, intimate gentle mood, open space on the right",
-       "shot": "Prop styling"
+       "note": "Check the willow stem and buds for strange shapes.",
+       "prompt": "A round sage green plaster podium with three matte pastel eggs at its base, beside a sprig of pussy willow, the podium top left empty for a product, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, sage green, cream and soft yellow tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Full frame crumpled silk fabric in deep burgundy and soft pink folds, low raking light creating glossy highlights and deep shadows, 100mm macro lens, rich tactile sensual texture, elegant Valentine mood, smooth calm area in the upper left for product placement",
-       "shot": "Texture background"
+       "note": "Podium edge must be round and clean.",
+       "prompt": "A round sage green plaster podium with three matte pastel eggs at its base, seen as a clean wide composition, the podium top left empty for a product. Photographed with a 35mm lens slightly from above in bright even daylight, sage green, cream and soft yellow palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Valentine’s Day 2027 is the peak for skincare gifts in online shops, and small brands need empty podiums with a seasonal feel for their own product photos."
+     "props_en": "a sprig of pussy willow",
+     "subject_en": "a round sage green plaster podium with three matte pastel eggs at its base",
+     "why_fa": "Easter falls on 28 March 2027 and online shops build spring sale banners from late February; empty podiums let them drop in their own products."
     },
     {
-     "idea_fa": "Ramadan gift box with dates and a lantern",
+     "idea_fa": "Spring cleaning product mockup with a plain spray bottle",
      "prompts": [
       {
-       "note": "Check the dates for repetition or melted shapes.",
-       "prompt": "Blank matte emerald green gift box with gold foil edges, lid slightly open showing rows of glossy Medjool dates on parchment, set on a warm sand colored stone surface, soft evening light, 50mm lens at 45 degrees, festive calm mood, wide empty space above",
-       "shot": "Blank packaging mockup"
+       "note": "The bottle must stay plain with zero marks or text.",
+       "prompt": "One plain amber glass spray bottle and a folded linen cloth on white tiles, the bottle surface plain and matte. Captured with an 85mm lens at eye level under soft diffused studio light from the left, amber, white and pale grey palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Check that the lantern’s hole pattern is regular.",
-       "prompt": "Brass Moroccan style lantern glowing softly beside small unbranded kraft gift boxes tied with twine and a ceramic bowl of dates, deep indigo dusk background, warm candle glow, 35mm lens low angle, cozy Ramadan evening mood, open dark space on the left",
-       "shot": "Prop styling"
+       "note": "Check the spray head for a sensible shape.",
+       "prompt": "One plain amber glass spray bottle and a folded linen cloth on white tiles, the bottle surface plain and matte, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, amber, white and pale grey tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "Check pistachios and dates for irregular shapes.",
-       "prompt": "Overhead flat lay of a woven tray with dates, dried apricots, pistachios and small blank gold tins on a deep teal linen tablecloth, crescent shaped brass decor, soft even daylight, 35mm lens top down, generous empty margin at the bottom",
-       "shot": "Seasonal flat lay"
+       "note": "Tile grout lines must stay straight.",
+       "prompt": "One plain amber glass spray bottle and a folded linen cloth on white tiles, seen as a clean wide composition, the bottle surface plain and matte. Photographed with a 35mm lens slightly from above in bright even daylight, amber, white and pale grey palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Ramadan starts on 8 February 2027, and shops and small brands launch Ramadan gift basket campaigns from January."
+     "props_en": "",
+     "subject_en": "one plain amber glass spray bottle and a folded linen cloth on white tiles",
+     "why_fa": "March and April are spring cleaning season in Europe, Turkey and Russia, and home-care shops need neutral mockups without brand marks."
     },
     {
-     "idea_fa": "Red and gold Lunar New Year packaging",
+     "idea_fa": "Seedling starter kit in terracotta pots",
      "prompts": [
       {
-       "note": "Check the mandarin leaves and the ribbon knot.",
-       "prompt": "Stack of blank glossy red gift boxes with gold ribbon bands on a polished dark walnut table, a few mandarin oranges with leaves beside them, warm golden key light, 85mm lens eye level, prosperous festive mood, empty red backdrop space on the right",
-       "shot": "Blank packaging mockup"
+       "note": "Count two pots only; leaves must look natural.",
+       "prompt": "Two small terracotta pots with green seedlings on a light wooden potting bench, fresh young leaves standing upright. Captured with an 85mm lens at eye level under soft diffused studio light from the left, terracotta, fresh green and warm wood palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "",
-       "prompt": "Empty cylindrical red lacquer podium on a gold paper backdrop, soft paper lantern glow blurred in the background, small scattered gold coins shaped as plain discs at the base, 50mm lens straight on, luxurious celebratory mood, wide clear space above the podium",
-       "shot": "Empty product podium"
+       "note": "Soil bag must stay plain with no print.",
+       "prompt": "Two small terracotta pots with green seedlings on a light wooden potting bench, beside a small bag of soil, fresh young leaves standing upright, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, terracotta, fresh green and warm wood tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Full frame handmade red mulberry paper with visible fibers and fine gold leaf flakes, soft side light revealing texture, 100mm macro lens, warm festive tactile feel, smooth calm center area for design overlay",
-       "shot": "Texture background"
+       "note": "Check that seedlings are not merged together.",
+       "prompt": "Two small terracotta pots with green seedlings on a light wooden potting bench, seen as a clean wide composition, fresh young leaves standing upright. Photographed with a 35mm lens slightly from above in bright even daylight, terracotta, fresh green and warm wood palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Lunar New Year is 6 February 2027, and online shops need red-and-gold packaging pictures without specific symbols for gift and sale campaigns."
+     "props_en": "a small bag of soil",
+     "subject_en": "two small terracotta pots with green seedlings on a light wooden potting bench",
+     "why_fa": "Gardening season opens in March across the northern hemisphere, and garden shops sell seed and pot kits online."
     },
     {
-     "idea_fa": "Beauty supplement and collagen jar mockup",
+     "idea_fa": "Kraft gift box for Eid al-Fitr with a green ribbon",
      "prompts": [
       {
-       "note": "Check the glass surfaces for unnatural reflections.",
-       "prompt": "Three blank amber glass supplement jars with matte white lids on a pale peach terrazzo surface, a scoop of light pink powder in a ceramic spoon, bright soft morning light, 50mm lens three-quarter view, clean wellness mood, empty space on the left",
-       "shot": "Blank packaging mockup"
+       "note": "Check the bow knot at 100% zoom.",
+       "prompt": "A kraft gift box tied with a green ribbon on sand linen, the ribbon tied in a simple flat bow. Captured with an 85mm lens at eye level under soft diffused studio light from the left, sand, olive green and warm gold palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "",
-       "prompt": "Unbranded pouch of collagen powder standing beside fresh cucumber slices, a glass of pale pink drink and a sprig of mint on a white marble counter, airy kitchen daylight, 35mm lens slight high angle, fresh healthy mood, open space above",
-       "shot": "Prop styling"
+       "note": "The box must carry no stamp or text.",
+       "prompt": "A kraft gift box tied with a green ribbon on sand linen, beside one dried date palm leaf, the ribbon tied in a simple flat bow, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, sand, olive green and warm gold tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "Check the leaf shadows for unnatural shapes.",
-       "prompt": "Empty stepped podium of pale sage and cream stone blocks, soft palm leaf shadow falling across it, sunny diffused light, 85mm lens eye level, calm spa like mood, large empty area above the top step",
-       "shot": "Empty product podium"
+       "note": "Leaf must look like one natural leaf.",
+       "prompt": "A kraft gift box tied with a green ribbon on sand linen, seen as a clean wide composition, the ribbon tied in a simple flat bow. Photographed with a 35mm lens slightly from above in bright even daylight, sand, olive green and warm gold palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Whole Foods’ 2027 trend is “beauty through nutrition” (Beautrition), and small supplement and collagen powder brands need blank packaging mockups."
+     "props_en": "one dried date palm leaf",
+     "subject_en": "a kraft gift box tied with a green ribbon on sand linen",
+     "why_fa": "Eid al-Fitr is expected around 9 to 10 March 2027, and gift shops in Turkey, Indonesia and the Gulf start Eid campaigns mid-Ramadan; this is a calmer angle than last month's sweet boxes."
     },
     {
-     "idea_fa": "Zero-waste refill and kraft packaging",
+     "idea_fa": "Mother's Day jewelry box with a single tulip",
      "prompts": [
       {
-       "note": "Labels must stay completely blank; check for random letters.",
-       "prompt": "Blank kraft paper stand up pouches and plain glass refill jars filled with oats and lentils on a reclaimed wood shelf, soft natural side light, 50mm lens straight on, earthy beige and olive palette, honest sustainable mood, empty wall space on the top",
-       "shot": "Blank packaging mockup"
+       "note": "Tulip should have one stem and a natural number of petals.",
+       "prompt": "A closed sage velvet jewelry box beside one pink tulip on a cream table, the velvet showing a soft nap. Captured with an 85mm lens at eye level under soft diffused studio light from the left, sage, blush pink and cream palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "",
-       "prompt": "Overhead flat lay of reusable cotton produce bags, a bamboo brush, a glass bottle and dried orange slices on a recycled grey paper background, soft even daylight, 35mm lens top down, calm eco mood, generous empty space in the center",
-       "shot": "Seasonal flat lay"
+       "note": "Box hinge line must be straight.",
+       "prompt": "A closed sage velvet jewelry box beside one pink tulip on a cream table, the velvet showing a soft nap, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, sage, blush pink and cream tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Full frame recycled cardboard texture with visible fibers and small flecks, warm low side light, 100mm macro lens, rustic tactile feel, neutral brown tones, clean even area for product cutouts",
-       "shot": "Texture background"
+       "note": "Keep the table surface clean of extra objects.",
+       "prompt": "A closed sage velvet jewelry box beside one pink tulip on a cream table, seen as a clean wide composition, the velvet showing a soft nap. Photographed with a 35mm lens slightly from above in bright even daylight, sage, blush pink and cream palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "The Zero Waste 2.0 trend and focus on sustainability make brands look for photos of unbranded kraft pouches and refill jars; this is still less supplied than plastic packaging."
+     "props_en": "",
+     "subject_en": "a closed sage velvet jewelry box beside one pink tulip on a cream table",
+     "why_fa": "Mothering Sunday in the UK falls on 7 March 2027 and Women's Day on 8 March; jewelry and gift shops need soft gift scenes."
     },
     {
-     "idea_fa": "Unlabelled olive oil bottle and local honey jar",
+     "idea_fa": "Plain ceramic tea canisters for spring tea launches",
      "prompts": [
       {
-       "note": "Check the olive leaves and the cork.",
-       "prompt": "Blank dark green glass olive oil bottle with a plain cream paper tag on a weathered limestone slab, a small branch of olives with leaves beside it, warm Mediterranean sunlight, 85mm lens eye level, earthy authentic mood, empty sunlit wall on the right",
-       "shot": "Blank packaging mockup"
+       "note": "Canisters must stay plain with no labels.",
+       "prompt": "Two plain matte ceramic tea canisters with wooden lids on a light birch shelf, the lids fitting neatly. Captured with an 85mm lens at eye level under soft diffused studio light from the left, off-white, birch and soft green palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Check the honeycomb cells for a messy pattern.",
-       "prompt": "Unlabeled glass jars of amber honey with wooden dippers on a rustic oak table, a piece of honeycomb on parchment and dried lavender, golden backlight through the honey, 50mm lens low angle, warm farm mood, open space above",
-       "shot": "Prop styling"
+       "note": "Check that the two lids match in size.",
+       "prompt": "Two plain matte ceramic tea canisters with wooden lids on a light birch shelf, beside a small dish of dried chamomile, the lids fitting neatly, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, off-white, birch and soft green tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Empty rough terracotta podium on a warm ochre backdrop, a few olive sprigs and wheat stems leaning at the side, soft directional sunlight with long shadow, 50mm lens straight on, rustic regional mood, clear space above the podium",
-       "shot": "Empty product podium"
+       "note": "Chamomile flowers should not melt together.",
+       "prompt": "Two plain matte ceramic tea canisters with wooden lids on a light birch shelf, seen as a clean wide composition, the lids fitting neatly. Photographed with a 35mm lens slightly from above in bright even daylight, off-white, birch and soft green palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "The 2027 “Terroir” trend means products with regional authenticity; online grocery and local-product shops need clean photos of unbranded bottles and jars."
+     "props_en": "a small dish of dried chamomile",
+     "subject_en": "two plain matte ceramic tea canisters with wooden lids on a light birch shelf",
+     "why_fa": "Spring tea and herbal blends launch in March, and Ramadan drinks keep tea brands active; plain canisters work as mockups."
     },
     {
-     "idea_fa": "Handmade ceramic jewellery dish for gifts",
+     "idea_fa": "Travertine arch niche display for spring products",
      "prompts": [
       {
-       "note": "Check rings and chain links for merging or breaks.",
-       "prompt": "Handmade speckled ceramic ring dish holding delicate gold rings and a thin chain, on a soft oatmeal linen next to a small vase of dried flowers, gentle morning window light, 100mm macro lens, warm intimate mood, empty space on the left",
-       "shot": "Prop styling"
+       "note": "The arch must be symmetrical.",
+       "prompt": "An empty travertine arch niche with one round plinth inside, the arch carved clean with gentle stone pores. Captured with an 85mm lens at eye level under soft diffused studio light from the left, travertine beige, warm sand and soft peach palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "",
-       "prompt": "Empty small travertine riser with a single folded ivory silk ribbon beside it, soft blush backdrop, diffused studio light, 85mm lens eye level, refined minimal mood, wide empty area for a jewelry product",
-       "shot": "Empty product podium"
+       "note": "Plinth must be one simple cylinder.",
+       "prompt": "An empty travertine arch niche with one round plinth inside, the arch carved clean with gentle stone pores, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, travertine beige, warm sand and soft peach tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "The card must be blank; check the earrings for symmetry.",
-       "prompt": "Overhead flat lay of a blank cream jewelry box, pressed pink tulips, a handwritten style blank card and gold hoop earrings on pale pink paper, soft even daylight, 50mm lens top down, tender feminine mood, generous empty space at the top",
-       "shot": "Seasonal flat lay"
+       "note": "Stone pores should look natural, not repeated.",
+       "prompt": "An empty travertine arch niche with one round plinth inside, seen as a clean wide composition, the arch carved clean with gentle stone pores. Photographed with a 35mm lens slightly from above in bright even daylight, travertine beige, warm sand and soft peach palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Valentine’s Day and International Women’s Day (8 March) boost sales of jewellery and handmade gifts, and the Local Flavor trend wants a local-maker feel."
+     "props_en": "",
+     "subject_en": "an empty travertine arch niche with one round plinth inside",
+     "why_fa": "Arched niche backdrops are popular for beauty and home product banners, and spring launches need warm stone scenes."
     },
     {
-     "idea_fa": "Nowruz scene with sprouts and coloured eggs for spring products",
+     "idea_fa": "Plain cotton tote bag mockup for spring fairs",
      "prompts": [
       {
-       "note": "Check the egg patterns and sprout stems for strange shapes.",
-       "prompt": "Fresh green wheatgrass sprouts in a low ceramic bowl tied with a red ribbon, hand painted eggs in turquoise and gold, a blank cream gift box beside them on a white linen table, bright spring daylight, 50mm lens three-quarter angle, joyful renewal mood, empty space on the right",
-       "shot": "Prop styling"
+       "note": "The tote must stay completely plain.",
+       "prompt": "A plain natural cotton tote bag hanging on a wooden wall peg, the fabric showing a soft canvas weave. Captured with an 85mm lens at eye level under soft diffused studio light from the left, natural cotton, warm wood and pale sage palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Check the hyacinths for an unnatural number of blooms.",
-       "prompt": "Empty mint green round podium surrounded by small pots of hyacinths in purple and white, soft pastel green backdrop, airy diffused light, 85mm lens eye level, fresh spring celebration mood, clear space above the podium",
-       "shot": "Empty product podium"
+       "note": "Check the handles for strange loops.",
+       "prompt": "A plain natural cotton tote bag hanging on a wooden wall peg, the fabric showing a soft canvas weave, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, natural cotton, warm wood and pale sage tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "The mirror must not have strange reflections.",
-       "prompt": "Overhead flat lay of red apples, gold coins as plain discs, dried sumac, garlic bulbs, a small round mirror and green sprouts on a turquoise patterned fabric, soft even daylight, 35mm lens top down, festive Persian spring mood, empty margin at the bottom",
-       "shot": "Seasonal flat lay"
+       "note": "One peg only, cleanly fixed to the wall.",
+       "prompt": "A plain natural cotton tote bag hanging on a wooden wall peg, seen as a clean wide composition, the fabric showing a soft canvas weave. Photographed with a 35mm lens slightly from above in bright even daylight, natural cotton, warm wood and pale sage palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Nowruz on 21 March and the arrival of spring send Iranian and international online shops looking for fresh green seasonal photos with a real cultural feel."
+     "props_en": "",
+     "subject_en": "a plain natural cotton tote bag hanging on a wooden wall peg",
+     "why_fa": "Spring markets and eco bag promotions start in March; small brands need plain totes for their own prints."
     },
     {
-     "idea_fa": "Home candles and diffusers for late winter",
+     "idea_fa": "Frosted dropper bottles for Women's Day skincare",
      "prompts": [
       {
-       "note": "Check that the flame has a natural shape.",
-       "prompt": "Unbranded amber glass candle jar glowing on a stack of linen bound books beside a chunky knit throw and a ceramic mug, cozy window with soft snow light behind, 35mm lens at table height, warm hygge mood, open space above the candle",
-       "shot": "Prop styling"
+       "note": "Count exactly three bottles; caps must match.",
+       "prompt": "Three plain frosted glass dropper bottles on a pink stone slab, the frosted glass catching soft highlights. Captured with an 85mm lens at eye level under soft diffused studio light from the left, blush pink, white and soft grey palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Rattan sticks must be straight and separate.",
-       "prompt": "Blank matte black reed diffuser bottle with natural rattan sticks and a plain white box on a dark slate surface, single moody side light, 85mm lens eye level, sophisticated evening mood, wide dark empty space on the left",
-       "shot": "Blank packaging mockup"
+       "note": "Bottles must carry no labels.",
+       "prompt": "Three plain frosted glass dropper bottles on a pink stone slab, beside a single white ranunculus, the frosted glass catching soft highlights, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, blush pink, white and soft grey tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Full frame soft cream wool knit texture with chunky cable pattern and tiny fibers, warm low angle light from the left, 100mm macro lens, cozy tactile winter feel, even calm surface area for product placement",
-       "shot": "Texture background"
+       "note": "Check the flower petals at 100% zoom.",
+       "prompt": "Three plain frosted glass dropper bottles on a pink stone slab, seen as a clean wide composition, the frosted glass catching soft highlights. Photographed with a 35mm lens slightly from above in bright even daylight, blush pink, white and soft grey palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "February is still cold, and small candle and home fragrance brands need styled photos for Valentine’s Day and a cosy winter feel."
+     "props_en": "a single white ranunculus",
+     "subject_en": "three plain frosted glass dropper bottles on a pink stone slab",
+     "why_fa": "International Women's Day on 8 March is a major gifting day in Russia, Turkey and Latin America, and skincare shops need fresh mockups."
     },
     {
-     "idea_fa": "Bath and self-care set for Women’s Day",
+     "idea_fa": "Spring pet bowl scene for pet shops",
      "prompts": [
       {
-       "note": "Soaps must have no writing or stamps.",
-       "prompt": "Overhead flat lay of handmade soap bars, a natural loofah, a folded waffle cotton towel and dried chamomile on a pale lilac surface, soft even daylight, 50mm lens top down, gentle self care mood, empty space in the upper right",
-       "shot": "Seasonal flat lay"
+       "note": "Bowl rim must be perfectly round.",
+       "prompt": "One matte sage ceramic pet bowl beside a folded wool blanket on oak, the bowl empty and clean. Captured with an 85mm lens at eye level under soft diffused studio light from the left, sage, oak and oatmeal palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "",
-       "prompt": "Blank white bath salt jar and glass bottles of oil on the edge of a freestanding bathtub, eucalyptus sprigs and steam in soft focus, morning light through frosted glass, 35mm lens side view, serene spa mood, open area on the left",
-       "shot": "Prop styling"
+       "note": "Blanket folds should look natural.",
+       "prompt": "One matte sage ceramic pet bowl beside a folded wool blanket on oak, the bowl empty and clean, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, sage, oak and oatmeal tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "Check drops and bubbles for unnatural shapes.",
-       "prompt": "Empty wet looking pale lavender podium with small water droplets, a few bubbles drifting, soft gradient lilac backdrop, clean studio light, 85mm lens eye level, fresh clean mood, large empty space above",
-       "shot": "Empty product podium"
+       "note": "Keep the floor boards straight and even.",
+       "prompt": "One matte sage ceramic pet bowl beside a folded wool blanket on oak, seen as a clean wide composition, the bowl empty and clean. Photographed with a 35mm lens slightly from above in bright even daylight, sage, oak and oatmeal palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "International Women’s Day on 8 March and the All the Feels trend (tactile texture) raise demand for photos of self-care products with real texture."
+     "props_en": "",
+     "subject_en": "one matte sage ceramic pet bowl beside a folded wool blanket on oak",
+     "why_fa": "Pet product shops refresh spring catalogs in February and March, and calm pet-accessory scenes are less supplied than pet portraits."
     },
     {
-     "idea_fa": "Eid al-Fitr sweets and maamoul box",
+     "idea_fa": "Kraft mailer box with tissue paper for online orders",
      "prompts": [
       {
-       "note": "Check the cookie patterns for strange repetition.",
-       "prompt": "Blank ivory gift box with an open lid revealing rows of maamoul cookies dusted with powdered sugar, gold tissue paper, on a soft beige marble surface, warm side light, 50mm lens at 45 degrees, elegant Eid mood, empty space above",
-       "shot": "Blank packaging mockup"
+       "note": "The box must carry no print or tape text.",
+       "prompt": "A plain kraft mailer box half open with white tissue paper inside, the tissue paper folded softly inside. Captured with an 85mm lens at eye level under soft diffused studio light from the left, kraft brown, white and pale blue palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Clean product",
+       "style": "Studio product"
       },
       {
-       "note": "Check the tea glasses and the tray rim for symmetry.",
-       "prompt": "Ornate brass tray with small glasses of mint tea, assorted pastries and blank gold gift tins on a deep plum velvet tablecloth, string lights blurred in the background, 85mm lens low angle, festive warm mood, open dark space on the right",
-       "shot": "Prop styling"
+       "note": "Check the lid fold and box corners.",
+       "prompt": "A plain kraft mailer box half open with white tissue paper inside, the tissue paper folded softly inside, a quiet everyday moment. Shot with a 50mm lens at a gentle three-quarter angle in warm morning window light, kraft brown, white and pale blue tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Lifestyle scene",
+       "style": "Natural lifestyle"
       },
       {
-       "note": "",
-       "prompt": "Full frame deep emerald velvet fabric with soft folds and a sprinkle of fine gold dust, warm side light, 100mm macro lens, luxurious tactile festive feel, smooth calm area in the center for products",
-       "shot": "Texture background"
+       "note": "Tissue paper should not look like fabric.",
+       "prompt": "A plain kraft mailer box half open with white tissue paper inside, seen as a clean wide composition, the tissue paper folded softly inside. Photographed with a 35mm lens slightly from above in bright even daylight, kraft brown, white and pale blue palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Wide with copy space",
+       "style": "Minimal banner"
       }
      ],
-     "why_fa": "Eid al-Fitr is around 9 March 2027, and online sweet shops and gift brands look for sweet box pictures from mid-Ramadan."
+     "props_en": "",
+     "subject_en": "a plain kraft mailer box half open with white tissue paper inside",
+     "why_fa": "Small online sellers prepare spring packaging photos for their shop pages; unboxing scenes without brands sell well to them."
     }
    ],
-   "month": "2026-11",
+   "month": "2026-12",
    "sources": [
     {
-     "title": "Adobe Stock: Create what's in demand (upload seasonal content early)",
+     "title": "Adobe Stock: Create what's in demand",
      "url": "https://helpx.adobe.com/stock/contributor/help/artist-hub-migration/creat-what-s-in-demand.html"
+    },
+    {
+     "title": "The National: Ramadan 2027 expected dates and Eid al-Fitr holiday",
+     "url": "https://www.thenationalnews.com/news/uae/2026/09/09/ramadan-2027-dates-eid-al-fitr-holiday/"
+    },
+    {
+     "title": "Getty Images: 2026 Creative Trends mid-year check-in",
+     "url": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in"
+    },
+    {
+     "title": "Creative Boom: Stocksy 2027 Visual Insights Report",
+     "url": "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont/"
     },
     {
      "title": "How creators are leveraging Adobe's 2026 Creative Trends",
      "url": "https://blog.adobe.com/en/publish/2026/01/08/how-creators-leveraging-adobe-2026-creative-trends"
     },
     {
-     "title": "Ramadan Begins – Feb. 8, 2027",
-     "url": "https://nationaltoday.com/ramadan-begins/"
-    },
-    {
-     "title": "Lunar New Year dates and zodiac animals (Royal Museums Greenwich)",
-     "url": "https://rmg.co.uk/stories/time/lunar-new-year-dates-animals-zodiac"
-    },
-    {
-     "title": "Whole Foods Market's top food and beverage trend predictions for 2027",
-     "url": "https://press.aboutamazon.com/2026/10/whole-foods-market-reveals-its-top-food-and-beverage-trend-predictions-for-2027"
-    },
-    {
-     "title": "Squareshot: 7 creative product photography composition ideas for 2026",
-     "url": "https://www.squareshot.com/post/7-creative-product-photography-composition-ideas-for-2026"
+     "title": "InfoMoney: Quando e o Carnaval 2027",
+     "url": "https://www.infomoney.com.br/brasil/quando-e-carnaval-2027/"
     }
    ],
-   "summary_fa": "Adobe recommends uploading seasonal content about 3 months early; in February and March 2027 online shops run campaigns for Lunar New Year (6 February), Ramadan (from 8 February), Valentine’s Day, Women’s Day, Eid al-Fitr (about 9 March) and Nowruz. The biggest needs are empty podiums, product scenes with seasonal props and unbranded packaging mockups. Adobe’s All the Feels (tactile texture) and Local Flavor trends, and 2027 food trends such as Beautrition, Terroir and Zero Waste 2.0, offer less competitive angles. Always keep labels and boxes completely blank and send only 3 different versions of each idea.",
-   "title_fa": "November 2026 report — for February and early March 2027 sales"
+   "summary_fa": "Adobe advises uploading seasonal content about three months early, so this month targets March 2027 and the weeks around it. Shops will run campaigns for the end of Ramadan and Eid al-Fitr (about 9 to 10 March), Mothering Sunday in the UK (7 March), International Women's Day (8 March), Nowruz (20 to 21 March), Easter (28 March) and spring cleaning and gardening. The strongest needs are empty podiums, plain packaging mockups and calm product scenes with one seasonal prop. Getty and Stocksy reports say buyers trust real, tactile, slightly imperfect craft over glossy AI looks, so favor matte stone, linen and ceramic. Keep every bottle, box and bag completely plain.",
+   "title_fa": "December 2026 report: for sales in February to April 2027"
   },
   {
    "audience": "food",
-   "created_at": "2026-11-02",
+   "created_at": "2026-12-01",
    "ideas": [
     {
-     "idea_fa": "Iftar table with dates and lentil soup",
+     "idea_fa": "Maslenitsa pancake stack with sour cream",
      "prompts": [
       {
-       "note": "Check the number of bowls and spoons for merging.",
-       "prompt": "Overhead view of an iftar table with bowls of red lentil soup, a plate of glossy dates, flatbread, fresh herbs and glasses of water on a deep blue patterned tablecloth, warm lantern light, 35mm lens top down, generous family table mood, empty space at one edge",
-       "shot": "Table from above"
+       "note": "Pancake edges should be lacy but not melted.",
+       "prompt": "A stack of thin golden pancakes on a blue ceramic plate, the top pancake lightly folded. Captured with an 85mm lens at a low 30 degree angle under soft side window light, golden, cobalt blue and cream palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Single ceramic bowl of creamy red lentil soup with a swirl of olive oil, lemon wedge and toasted cumin on a warm sand colored table, soft evening side light, 85mm lens at 30 degrees, comforting mood, blurred lantern glow and empty space on the right",
-       "shot": "Menu dish"
+       "note": "Plate rim must be round.",
+       "prompt": "A stack of thin golden pancakes on a blue ceramic plate, beside a small bowl of sour cream, the top pancake lightly folded, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, golden, cobalt blue and cream tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "Check the date pits for unnatural shapes.",
-       "prompt": "Close up of Medjool dates in a small brass bowl, some split to show the flesh, beside a glass of milk on dark walnut wood, warm golden light, 100mm macro lens, rich sticky texture, intimate Ramadan evening mood, dark empty space on the left",
-       "shot": "Ingredients close-up"
+       "note": "One small bowl only.",
+       "prompt": "A stack of thin golden pancakes on a blue ceramic plate, seen as a close textured detail, the top pancake lightly folded. Photographed with a 100mm macro lens in low warm side light, golden, cobalt blue and cream palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Ramadan from 8 February 2027; restaurants, food delivery apps and food brands start iftar campaigns a few weeks early."
+     "props_en": "a small bowl of sour cream",
+     "subject_en": "a stack of thin golden pancakes on a blue ceramic plate",
+     "why_fa": "Maslenitsa week runs about 8 to 14 March 2027 in Russia, and food brands and cafes need fresh pancake images for menus and ads."
     },
     {
-     "idea_fa": "Lunar New Year dumplings and long noodles",
+     "idea_fa": "Braided Easter bread with three dyed eggs",
      "prompts": [
       {
-       "note": "Check the dumpling pleats and chopsticks.",
-       "prompt": "Bamboo steamer basket of pleated pork dumplings with a small dish of black vinegar and chili oil on a red lacquer table, rising steam, warm key light, 50mm lens at 45 degrees, festive appetizing mood, empty red space on the right",
-       "shot": "Menu dish"
+       "note": "Count three eggs; braid strands must stay continuous.",
+       "prompt": "A round braided Easter bread with three dyed eggs on a wooden board, the crust golden and evenly baked. Captured with an 85mm lens at a low 30 degree angle under soft side window light, golden brown, terracotta and soft blue palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "Check the fish’s eyes and fins for strange shapes.",
-       "prompt": "Overhead view of a Lunar New Year family table with a whole steamed fish, long noodles, dumplings, mandarin oranges and small bowls of rice on a red tablecloth, soft warm light, 35mm lens top down, abundant celebratory mood, empty margin at the top",
-       "shot": "Table from above"
+       "note": "Egg colors should be smooth and plain.",
+       "prompt": "A round braided Easter bread with three dyed eggs on a wooden board, the crust golden and evenly baked, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, golden brown, terracotta and soft blue tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "Noodles must not be fused together or endless.",
-       "prompt": "Wok of long noodles tossed over a high flame in a home kitchen, glossy sauce, scallions and sesame in mid air, dramatic warm side light against a dark background, 50mm lens side view, energetic cooking mood, dark empty space above",
-       "shot": "Cooking in progress"
+       "note": "Check the board edge for warping.",
+       "prompt": "A round braided Easter bread with three dyed eggs on a wooden board, seen as a close textured detail, the crust golden and evenly baked. Photographed with a 100mm macro lens in low warm side light, golden brown, terracotta and soft blue palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Lunar New Year on 6 February 2027; Asian restaurants and food ordering apps need pictures of symbolic dishes such as dumplings and noodles."
+     "props_en": "",
+     "subject_en": "a round braided Easter bread with three dyed eggs on a wooden board",
+     "why_fa": "Easter on 28 March 2027 (Orthodox Easter on 2 May) drives bakery and recipe content in Europe, Latin America and Russia."
     },
     {
-     "idea_fa": "Chocolate dessert and Valentine’s dinner for two",
+     "idea_fa": "Bright green pea soup for spring menus",
      "prompts": [
       {
-       "note": "",
-       "prompt": "Molten chocolate lava cake on a matte black plate with fresh raspberries and a dusting of cocoa, a glossy chocolate drip, single moody spotlight, 85mm lens at 30 degrees, indulgent romantic mood, deep dark empty space on the left",
-       "shot": "Menu dish"
+       "note": "Soup surface should be smooth and creamy.",
+       "prompt": "A bowl of bright green pea soup on a pale ceramic table, a few mint leaves resting on top. Captured with an 85mm lens at a low 30 degree angle under soft side window light, fresh green, pale grey and white palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "Check the number of glasses and forks.",
-       "prompt": "Overhead view of a dinner for two with two plates of seared salmon, a shared salad, two wine glasses with red drink and a small candle on a dark linen tablecloth, warm candle light, 35mm lens top down, intimate mood, empty space between the plates",
-       "shot": "Table from above"
+       "note": "Check pea pods for natural shapes.",
+       "prompt": "A bowl of bright green pea soup on a pale ceramic table, beside a few fresh pea pods, a few mint leaves resting on top, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, fresh green, pale grey and white tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Close up of broken dark chocolate shards, cocoa nibs and fresh strawberries on a rose pink stone surface, soft side light, 100mm macro lens, glossy and crumbly textures, sensual Valentine mood, empty space at the top",
-       "shot": "Ingredients close-up"
+       "note": "One bowl only.",
+       "prompt": "A bowl of bright green pea soup on a pale ceramic table, seen as a close textured detail, a few mint leaves resting on top. Photographed with a 100mm macro lens in low warm side light, fresh green, pale grey and white palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Valentine’s Day is one of the biggest-spending days of the year for restaurants and pastry shops, and dinner-for-two menus and ads are prepared from early January."
+     "props_en": "a few fresh pea pods",
+     "subject_en": "a bowl of bright green pea soup on a pale ceramic table",
+     "why_fa": "Spring green dishes appear on restaurant menus from March, and light soups fit both Lent and Ramadan menus."
     },
     {
-     "idea_fa": "Bean and lentil bowl as a main dish",
+     "idea_fa": "Apricot amardeen drink for Ramadan",
      "prompts": [
       {
-       "note": "Check the beans for uniform repetition.",
-       "prompt": "Shallow ceramic bowl of brothy butter beans with garlic, lemon zest, olive oil and charred bread on a pale stone table, soft natural window light, 50mm lens at 45 degrees, cozy wholesome mood, empty space on the right",
-       "shot": "Menu dish"
+       "note": "Count two glasses; rims must be clean circles.",
+       "prompt": "Two glasses of apricot amardeen drink beside a small plate of dried apricots, the drink a rich orange color. Captured with an 85mm lens at a low 30 degree angle under soft side window light, apricot orange, deep teal and brass palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Close up of heirloom beans in speckled purple, cream and black spilling from a linen sack onto rustic wood, warm low side light, 100mm macro lens, rich glossy and matte textures, earthy pantry mood, dark empty space at the top",
-       "shot": "Ingredients close-up"
+       "note": "Dried apricots must not merge.",
+       "prompt": "Two glasses of apricot amardeen drink beside a small plate of dried apricots, the drink a rich orange color, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, apricot orange, deep teal and brass tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Overhead view of colorful lentil and crispy chickpea grain bowls with roasted vegetables, herbs and tahini drizzle on a terracotta table, bright daylight, 35mm lens top down, fresh plant based mood, generous empty margin at the bottom",
-       "shot": "Table from above"
+       "note": "Drink surface should be calm and still.",
+       "prompt": "Two glasses of apricot amardeen drink beside a small plate of dried apricots, seen as a close textured detail, the drink a rich orange color. Photographed with a 100mm macro lens in low warm side light, apricot orange, deep teal and brass palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "“Bean Boom” is one of the main 2027 trends; healthy food brands and restaurants look for colourful pictures of bean and pulse dishes."
+     "props_en": "",
+     "subject_en": "two glasses of apricot amardeen drink beside a small plate of dried apricots",
+     "why_fa": "Ramadan runs about 8 February to 9 March 2027; iftar drink images are needed by cafes and food apps in Turkey, the Gulf and Indonesia."
     },
     {
-     "idea_fa": "Yōshoku comfort food: Japanese curry and omurice",
+     "idea_fa": "Green asparagus bundle on a marble board",
      "prompts": [
       {
-       "note": "Katsu slices must be even and not merged.",
-       "prompt": "Plate of Japanese curry rice with golden breaded pork cutlet sliced on top, glossy brown curry sauce and pickled red vegetables on a cream ceramic plate, warm diner light, 50mm lens at 45 degrees, nostalgic comfort mood, empty space on the left",
-       "shot": "Menu dish"
+       "note": "Spears should be straight and separate.",
+       "prompt": "A bundle of green asparagus tied with twine on a white marble board, the tips fresh and tight. Captured with an 85mm lens at a low 30 degree angle under soft side window light, spring green, white marble and natural twine palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Close up of a fluffy omurice with silky yellow omelette folded over ketchup rice, glossy demi glace sauce drizzle, 100mm macro lens, soft top light, smooth tender texture, cozy homestyle mood, warm blurred background with space above",
-       "shot": "Ingredients close-up"
+       "note": "Twine should tie once around the bundle.",
+       "prompt": "A bundle of green asparagus tied with twine on a white marble board, the tips fresh and tight, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, spring green, white marble and natural twine tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "Check the sandwich layers.",
-       "prompt": "Overhead view of a cafe lunch spread with a katsu sandwich on soft milk bread, a tamago sandwich, miso soup and green tea on a light wood table, bright daylight, 35mm lens top down, cheerful casual mood, empty space at the top right",
-       "shot": "Table from above"
+       "note": "Marble veins should look natural.",
+       "prompt": "A bundle of green asparagus tied with twine on a white marble board, seen as a close textured detail, the tips fresh and tight. Photographed with a 100mm macro lens in low warm side light, spring green, white marble and natural twine palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Whole Foods’ Yōshoku trend for 2027; restaurants and food apps look for photos of curry rice, omurice and katsu sandwiches, and supply is still low."
+     "props_en": "",
+     "subject_en": "a bundle of green asparagus tied with twine on a white marble board",
+     "why_fa": "Asparagus season starts in March in Europe and is a classic spring menu and grocery image."
     },
     {
-     "idea_fa": "Bitter greens salad and alcohol-free bitter drink",
+     "idea_fa": "Herb-crusted roast lamb for Easter tables",
      "prompts": [
       {
-       "note": "",
-       "prompt": "Vibrant salad of radicchio, endive and blood orange segments with shaved fennel and walnuts on a white ceramic plate, crisp daylight from the side, 85mm lens at 30 degrees, fresh sophisticated mood, empty light grey space on the right",
-       "shot": "Menu dish"
+       "note": "Check the meat shape for one clear roast.",
+       "prompt": "A herb-crusted roast lamb on a wide ceramic platter, the crust golden with green herbs. Captured with an 85mm lens at a low 30 degree angle under soft side window light, golden brown, rosemary green and stone palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "Check leaf veins and drops for unnatural patterns.",
-       "prompt": "Close up of radicchio leaves with deep purple and white veins, dewy water droplets, on dark slate, moody side light, 100mm macro lens, crisp textured leaves, elegant bold palette, dark empty space on the left",
-       "shot": "Ingredients close-up"
+       "note": "Platter rim should be round.",
+       "prompt": "A herb-crusted roast lamb on a wide ceramic platter, beside a sprig of rosemary, the crust golden with green herbs, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, golden brown, rosemary green and stone tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Overhead view of a bar counter with three amber nonalcoholic spritz glasses with orange peel and rosemary, small bowls of olives on green marble, warm golden evening light, 35mm lens top down, social aperitivo mood, empty space at the bottom",
-       "shot": "Table from above"
+       "note": "Herbs must not look like grass.",
+       "prompt": "A herb-crusted roast lamb on a wide ceramic platter, seen as a close textured detail, the crust golden with green herbs. Photographed with a 100mm macro lens in low warm side light, golden brown, rosemary green and stone palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "The 2027 “Bitter Done Better” trend: radicchio, endive and alcohol-free bitter drinks; a fresh topic with few photos so far."
+     "props_en": "a sprig of rosemary",
+     "subject_en": "a herb-crusted roast lamb on a wide ceramic platter",
+     "why_fa": "Roast lamb is a central Easter and Eid dish in many markets, from Greece and Turkey to Brazil."
     },
     {
-     "idea_fa": "New fusion dishes such as birria ramen and burger tacos",
+     "idea_fa": "Brazilian chocolate Easter eggs in kraft wrap",
      "prompts": [
       {
-       "note": "Check the noodles and the meat slices.",
-       "prompt": "Deep bowl of birria ramen with rich red chili broth, shredded braised beef, noodles, cilantro, onion and lime on a dark wooden table, rising steam, warm side light, 50mm lens at 45 degrees, bold hearty mood, empty dark space on the right",
-       "shot": "Menu dish"
+       "note": "Eggs must be two smooth ovals.",
+       "prompt": "Two large chocolate Easter eggs half wrapped in plain kraft paper, the chocolate shell matte and smooth. Captured with an 85mm lens at a low 30 degree angle under soft side window light, cocoa brown, kraft and warm wood palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "Steam and fat must look natural.",
-       "prompt": "Smash burger patties sizzling on a cast iron griddle with melting cheese and onions, small flour tortillas warming beside them, smoky backlight, 35mm lens low side angle, energetic street food mood, dark empty space above",
-       "shot": "Cooking in progress"
+       "note": "Paper must stay plain with no print.",
+       "prompt": "Two large chocolate Easter eggs half wrapped in plain kraft paper, the chocolate shell matte and smooth, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, cocoa brown, kraft and warm wood tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Overhead view of a fusion party spread with crab rangoon dip, scallion pancakes cut in wedges, mango sticky rice ice cream and colorful sauces on a teal table, bright even light, 35mm lens top down, playful vivid mood, open space at the top",
-       "shot": "Table from above"
+       "note": "Check the paper fold edges.",
+       "prompt": "Two large chocolate Easter eggs half wrapped in plain kraft paper, seen as a close textured detail, the chocolate shell matte and smooth. Photographed with a 100mm macro lens in low warm side light, cocoa brown, kraft and warm wood palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "The Dish Reinvention trend for 2027; restaurants and food magazines want bold, colourful fusion dish pictures for menus and social media."
+     "props_en": "",
+     "subject_en": "two large chocolate Easter eggs half wrapped in plain kraft paper",
+     "why_fa": "In Brazil, large chocolate Easter eggs are a major retail season, and shops and bakeries need generic images without brands."
     },
     {
-     "idea_fa": "Zero-waste cooking with bread and vegetable scraps",
+     "idea_fa": "Indonesian kolak for iftar",
      "prompts": [
       {
-       "note": "",
-       "prompt": "Pot of golden vegetable broth simmering with onion skins, carrot tops and herb stems on a gas stove in a rustic kitchen, soft steam, warm window light, 35mm lens side view, resourceful homey mood, empty wall space on the left",
-       "shot": "Cooking in progress"
+       "note": "Banana and sweet potato pieces must look natural.",
+       "prompt": "A bowl of Indonesian kolak with banana and sweet potato on a wooden table, the coconut sauce creamy and calm. Captured with an 85mm lens at a low 30 degree angle under soft side window light, coconut cream, banana yellow and pandan green palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Plate of pasta tossed with crispy toasted breadcrumbs, garlic, chili flakes and parsley on a speckled stoneware plate, natural daylight, 85mm lens at 30 degrees, rustic honest mood, empty light linen space on the right",
-       "shot": "Menu dish"
+       "note": "One pandan leaf only.",
+       "prompt": "A bowl of Indonesian kolak with banana and sweet potato on a wooden table, beside a pandan leaf, the coconut sauce creamy and calm, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, coconut cream, banana yellow and pandan green tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Close up of stale sourdough bread ends, broccoli stems and citrus peels arranged on a worn wooden board, soft side light, 100mm macro lens, crusty and fibrous textures, earthy sustainable mood, empty space at the top",
-       "shot": "Ingredients close-up"
+       "note": "Bowl rim must be round.",
+       "prompt": "A bowl of Indonesian kolak with banana and sweet potato on a wooden table, seen as a close textured detail, the coconut sauce creamy and calm. Photographed with a 100mm macro lens in low warm side light, coconut cream, banana yellow and pandan green palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Zero Waste 2.0 is a 2027 trend, and food blogs and brands look for real pictures of upcycled cooking."
+     "props_en": "a pandan leaf",
+     "subject_en": "a bowl of Indonesian kolak with banana and sweet potato on a wooden table",
+     "why_fa": "Indonesia is the largest Ramadan market, and kolak is a signature iftar dessert with few clean stock images."
     },
     {
-     "idea_fa": "Nowruz herb rice with fish and herb frittata",
+     "idea_fa": "Ramadan pide flatbread with sesame",
      "prompts": [
       {
-       "note": "Check the rice grains and the fish skin.",
-       "prompt": "Platter of fluffy green herb rice with a golden pan fried white fish fillet, lemon wedges and fresh herbs on a turquoise ceramic plate, bright spring daylight, 50mm lens at 45 degrees, festive Persian mood, empty space on the right",
-       "shot": "Menu dish"
+       "note": "The pressed pattern should be simple, not text-like.",
+       "prompt": "A round Ramadan pide flatbread with sesame seeds on a wooden board, the crust golden with a soft pressed pattern. Captured with an 85mm lens at a low 30 degree angle under soft side window light, golden brown, sesame cream and dark wood palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Overhead view of a Nowruz lunch table with herb rice, a herb frittata cut into wedges, yogurt with cucumber, flatbread and a bowl of wheatgrass sprouts on a white embroidered tablecloth, soft daylight, 35mm lens top down, joyful spring mood, empty margin at the bottom",
-       "shot": "Table from above"
+       "note": "Sesame seeds should look natural.",
+       "prompt": "A round Ramadan pide flatbread with sesame seeds on a wooden board, the crust golden with a soft pressed pattern, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, golden brown, sesame cream and dark wood tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Close up of fresh chopped dill, parsley, cilantro and fenugreek piled on a wooden board with saffron threads in a small brass dish, bright side light, 100mm macro lens, vivid green textures, fresh spring mood, empty space on the left",
-       "shot": "Ingredients close-up"
+       "note": "Check the bread edge for a smooth curve.",
+       "prompt": "A round Ramadan pide flatbread with sesame seeds on a wooden board, seen as a close textured detail, the crust golden with a soft pressed pattern. Photographed with a 100mm macro lens in low warm side light, golden brown, sesame cream and dark wood palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Nowruz on 21 March; Iranian restaurants worldwide and food brands lack real, high-quality pictures for Nowruz menus."
+     "props_en": "",
+     "subject_en": "a round Ramadan pide flatbread with sesame seeds on a wooden board",
+     "why_fa": "Turkish Ramadan pide is bought daily during Ramadan, and Turkish food brands and bakeries need fresh images."
     },
     {
-     "idea_fa": "Cheese board with regional olive oil and honey",
+     "idea_fa": "Fresh spring strawberries in a ceramic bowl",
      "prompts": [
       {
-       "note": "Check the honeycomb and the cheese slices.",
-       "prompt": "Overhead view of a rustic grazing board with aged hard cheese wedges, cured ham ribbons, honeycomb, figs, olives and a small dish of olive oil on weathered oak, warm afternoon light, 35mm lens top down, generous artisanal mood, empty space at the top",
-       "shot": "Table from above"
+       "note": "Count roughly a small handful; seeds should look natural.",
+       "prompt": "A shallow ceramic bowl of fresh strawberries on a light linen cloth, the berries ripe with green tops. Captured with an 85mm lens at a low 30 degree angle under soft side window light, strawberry red, linen and soft white palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "The oil stream must be continuous and natural.",
-       "prompt": "Close up of golden olive oil being poured slowly into a shallow ceramic dish with flakes of sea salt, backlit by warm sun, 100mm macro lens, glossy liquid texture, Mediterranean mood, soft blurred olive grove tones with space on the right",
-       "shot": "Ingredients close-up"
+       "note": "Green tops must stay attached.",
+       "prompt": "A shallow ceramic bowl of fresh strawberries on a light linen cloth, the berries ripe with green tops, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, strawberry red, linen and soft white tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Slice of toasted rustic bread with ricotta, drizzled regional honey and crushed pistachios on a small stoneware plate, soft side window light, 85mm lens at 30 degrees, simple elegant cafe mood, empty space on the left",
-       "shot": "Menu dish"
+       "note": "Linen folds should be calm.",
+       "prompt": "A shallow ceramic bowl of fresh strawberries on a light linen cloth, seen as a close textured detail, the berries ripe with green tops. Photographed with a 100mm macro lens in low warm side light, strawberry red, linen and soft white palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "The 2027 Terroir trend means buyers want regional authenticity; cafés and delis look for pictures of cheese boards and local products."
+     "props_en": "",
+     "subject_en": "a shallow ceramic bowl of fresh strawberries on a light linen cloth",
+     "why_fa": "Early strawberries arrive in March and are used for spring dessert and grocery ads."
     },
     {
-     "idea_fa": "Eid al-Fitr sweets and cookies",
+     "idea_fa": "Matcha latte cup on a pale stone table",
      "prompts": [
       {
-       "note": "Check the cookie patterns and the cup.",
-       "prompt": "Stack of maamoul cookies filled with dates, dusted with powdered sugar, on a small gold rimmed plate beside a cup of Arabic coffee, warm soft light, 85mm lens at 30 degrees, festive elegant mood, blurred string lights and empty space on the right",
-       "shot": "Menu dish"
+       "note": "Foam should be smooth and still.",
+       "prompt": "A matte ceramic cup of matcha latte on a pale stone table, the foam smooth with a soft green color. Captured with an 85mm lens at a low 30 degree angle under soft side window light, matcha green, pale stone and cream palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Menu dish",
+       "style": "Editorial food"
       },
       {
-       "note": "",
-       "prompt": "Tray of freshly baked semolina cookies cooling on a rack in a warm home kitchen, light dusting of sugar in the air, golden oven glow from the side, 35mm lens side view, cozy family baking mood, empty space above",
-       "shot": "Cooking in progress"
+       "note": "Whisk prongs must look tidy; skip it if it fails.",
+       "prompt": "A matte ceramic cup of matcha latte on a pale stone table, beside a small bamboo whisk resting on a dish, the foam smooth with a soft green color, a quiet everyday moment. Shot with a 35mm lens straight from above in bright even daylight, matcha green, pale stone and cream tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Table from above",
+       "style": "Flat lay food"
       },
       {
-       "note": "",
-       "prompt": "Overhead view of an Eid dessert table with baklava, date cookies, Turkish delight cubes and small glasses of tea on an ornate brass tray over a burgundy cloth, soft warm light, 35mm lens top down, abundant celebratory mood, empty margin on the left",
-       "shot": "Table from above"
+       "note": "One cup only.",
+       "prompt": "A matte ceramic cup of matcha latte on a pale stone table, seen as a close textured detail, the foam smooth with a soft green color. Photographed with a 100mm macro lens in low warm side light, matcha green, pale stone and cream palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Close detail",
+       "style": "Macro food texture"
       }
      ],
-     "why_fa": "Eid al-Fitr around 9 March 2027; pastry shops and food brands look for pictures of maamoul, date sweets and sweet trays from mid-Ramadan."
+     "props_en": "a small bamboo whisk resting on a dish",
+     "subject_en": "a matte ceramic cup of matcha latte on a pale stone table",
+     "why_fa": "Green tea drinks keep growing on cafe menus, and spring green tones fit seasonal cafe campaigns."
     }
    ],
-   "month": "2026-11",
+   "month": "2026-12",
    "sources": [
     {
-     "title": "Adobe Stock: Create what's in demand (upload seasonal content early)",
+     "title": "Adobe Stock: Create what's in demand",
      "url": "https://helpx.adobe.com/stock/contributor/help/artist-hub-migration/creat-what-s-in-demand.html"
+    },
+    {
+     "title": "The National: Ramadan 2027 expected dates and Eid al-Fitr holiday",
+     "url": "https://www.thenationalnews.com/news/uae/2026/09/09/ramadan-2027-dates-eid-al-fitr-holiday/"
+    },
+    {
+     "title": "Getty Images: 2026 Creative Trends mid-year check-in",
+     "url": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in"
+    },
+    {
+     "title": "Creative Boom: Stocksy 2027 Visual Insights Report",
+     "url": "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont/"
     },
     {
      "title": "How creators are leveraging Adobe's 2026 Creative Trends",
      "url": "https://blog.adobe.com/en/publish/2026/01/08/how-creators-leveraging-adobe-2026-creative-trends"
     },
     {
-     "title": "Ramadan Begins – Feb. 8, 2027",
-     "url": "https://nationaltoday.com/ramadan-begins/"
-    },
-    {
-     "title": "Lunar New Year dates and zodiac animals (Royal Museums Greenwich)",
-     "url": "https://rmg.co.uk/stories/time/lunar-new-year-dates-animals-zodiac"
-    },
-    {
-     "title": "Whole Foods Market's top food and beverage trend predictions for 2027",
-     "url": "https://press.aboutamazon.com/2026/10/whole-foods-market-reveals-its-top-food-and-beverage-trend-predictions-for-2027"
-    },
-    {
-     "title": "The Grocer: Whole Foods bets on bitter flavours, beans and beautrition for 2027",
-     "url": "https://www.thegrocer.co.uk/news/whole-foods-bets-on-bitter-flavours-beans-and-beautrition-to-shape-grocery-in-2027/724862.article"
+     "title": "InfoMoney: Quando e o Carnaval 2027",
+     "url": "https://www.infomoney.com.br/brasil/quando-e-carnaval-2027/"
     }
    ],
-   "summary_fa": "This month work for February and early March 2027: Lunar New Year (6 February), the start of Ramadan and iftar (8 February), Valentine’s dinner, Eid al-Fitr (about 9 March) and Nowruz. In October 2026 Whole Foods announced eight 2027 food trends: Bean Boom, Yōshoku (Western food Japanese-style), Bitter Done Better, Dish Reinvention, Terroir, Beautrition, Ingredient Minimalism and Zero Waste 2.0; these are still under-supplied on stock sites. Natural light, real food texture and handmade dishes fit Adobe’s All the Feels trend. Avoid hands in close-ups and readable labels, and check the number of spoons, glasses and chopsticks at 100% zoom.",
-   "title_fa": "November 2026 report — for February and early March 2027 sales"
+   "summary_fa": "This month targets March 2027 food demand: Ramadan iftar and suhoor (about 8 February to 9 March), Eid al-Fitr, Maslenitsa in Russia (about 8 to 14 March), Western Easter on 28 March and the first spring produce such as asparagus, peas and strawberries. Markets beyond Europe matter: Indonesian kolak, Turkish Ramadan pide and Brazilian chocolate Easter eggs have few clean stock images. Buyers prefer real food texture and natural light over glossy perfection. Avoid hands, pouring and splashes, keep counted items small, and check plates, glasses and egg counts at 100% zoom.",
+   "title_fa": "December 2026 report: for sales in February to April 2027"
+  },
+  {
+   "audience": "realestate",
+   "created_at": "2026-12-01",
+   "ideas": [
+    {
+     "idea_fa": "Bright tidy living room after spring cleaning",
+     "prompts": [
+      {
+       "note": "Check sofa legs and cushion count.",
+       "prompt": "A tidy bright living room with a linen sofa and one potted olive tree, the floor clear and the cushions neat. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, linen white, olive green and pale oak palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Windows should have straight frames.",
+       "prompt": "A tidy bright living room with a linen sofa and one potted olive tree, the floor clear and the cushions neat, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, linen white, olive green and pale oak tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "The olive tree should look like one natural plant.",
+       "prompt": "A tidy bright living room with a linen sofa and one potted olive tree, seen as a clean wide composition, the floor clear and the cushions neat. Photographed with a 28mm lens from a slightly low angle in gentle morning light, linen white, olive green and pale oak palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "a tidy bright living room with a linen sofa and one potted olive tree",
+     "why_fa": "Spring is the peak season for listings, moving and home refresh in Europe, Turkey and Russia, and agents need calm bright interiors."
+    },
+    {
+     "idea_fa": "Empty staged apartment ready for sale",
+     "prompts": [
+      {
+       "note": "Floor boards must run straight.",
+       "prompt": "An empty bright apartment room with an oak floor and a large window, the walls freshly painted. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, warm white, oak and soft grey palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Window frames should be symmetrical.",
+       "prompt": "An empty bright apartment room with an oak floor and a large window, the walls freshly painted, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, warm white, oak and soft grey tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Keep the room empty of strange objects.",
+       "prompt": "An empty bright apartment room with an oak floor and a large window, seen as a clean wide composition, the walls freshly painted. Photographed with a 28mm lens from a slightly low angle in gentle morning light, warm white, oak and soft grey palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "an empty bright apartment room with an oak floor and a large window",
+     "why_fa": "Listing photos for empty homes are needed all spring, and empty rooms are easy for agencies to reuse."
+    },
+    {
+     "idea_fa": "Small balcony garden in spring",
+     "prompts": [
+      {
+       "note": "Check the chair legs and hinges.",
+       "prompt": "A small apartment balcony with two potted plants and one folding wooden chair, the railing simple and solid. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, terracotta, leafy green and warm wood palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Railing bars must be even and straight.",
+       "prompt": "A small apartment balcony with two potted plants and one folding wooden chair, the railing simple and solid, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, terracotta, leafy green and warm wood tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Count two pots only.",
+       "prompt": "A small apartment balcony with two potted plants and one folding wooden chair, seen as a clean wide composition, the railing simple and solid. Photographed with a 28mm lens from a slightly low angle in gentle morning light, terracotta, leafy green and warm wood palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "a small apartment balcony with two potted plants and one folding wooden chair",
+     "why_fa": "Balcony and small-space living is a steady theme for apartment marketing as weather warms in March."
+    },
+    {
+     "idea_fa": "Modern front door with a brass handle",
+     "prompts": [
+      {
+       "note": "The handle must be one clean lever shape.",
+       "prompt": "A closed front door of a modern house with a brass lever handle, the door painted a deep green. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, deep green, brass and pale stone palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "No house number or sign should appear.",
+       "prompt": "A closed front door of a modern house with a brass lever handle, beside a potted bay tree, the door painted a deep green, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, deep green, brass and pale stone tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Check the door panel lines.",
+       "prompt": "A closed front door of a modern house with a brass lever handle, seen as a clean wide composition, the door painted a deep green. Photographed with a 28mm lens from a slightly low angle in gentle morning light, deep green, brass and pale stone palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "a potted bay tree",
+     "subject_en": "a closed front door of a modern house with a brass lever handle",
+     "why_fa": "Move-in and new-owner content needs clean front door images, also useful for lock and security services."
+    },
+    {
+     "idea_fa": "Moving boxes in a bright empty room",
+     "prompts": [
+      {
+       "note": "Count three boxes; they must carry no text.",
+       "prompt": "Three closed cardboard moving boxes stacked in an empty bright room, the boxes plain and taped. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, kraft brown, white and pale oak palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Tape lines should be straight.",
+       "prompt": "Three closed cardboard moving boxes stacked in an empty bright room, the boxes plain and taped, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, kraft brown, white and pale oak tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Check box corners for warping.",
+       "prompt": "Three closed cardboard moving boxes stacked in an empty bright room, seen as a clean wide composition, the boxes plain and taped. Photographed with a 28mm lens from a slightly low angle in gentle morning light, kraft brown, white and pale oak palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "three closed cardboard moving boxes stacked in an empty bright room",
+     "why_fa": "Spring is the busiest moving season, and moving, storage and mortgage companies need generic move-in images."
+    },
+    {
+     "idea_fa": "Calm dining room for family gatherings",
+     "prompts": [
+      {
+       "note": "Count three chairs; check all chair legs.",
+       "prompt": "A calm dining room with a round wooden table and three chairs, the table bare and clean. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, walnut, cream and soft sage palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Table must be a clean circle.",
+       "prompt": "A calm dining room with a round wooden table and three chairs, beside a small vase with one branch, the table bare and clean, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, walnut, cream and soft sage tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "The vase branch should look natural.",
+       "prompt": "A calm dining room with a round wooden table and three chairs, seen as a clean wide composition, the table bare and clean. Photographed with a 28mm lens from a slightly low angle in gentle morning light, walnut, cream and soft sage palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "a small vase with one branch",
+     "subject_en": "a calm dining room with a round wooden table and three chairs",
+     "why_fa": "Ramadan iftars, Easter lunches and spring hosting make dining rooms a seasonal interior theme."
+    },
+    {
+     "idea_fa": "Timber clad house with large windows",
+     "prompts": [
+      {
+       "note": "Window frames should be straight and aligned.",
+       "prompt": "A modern timber clad house with large windows on a quiet green lot, the lawn freshly cut. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, warm cedar, glass and fresh green palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Timber boards must run evenly.",
+       "prompt": "A modern timber clad house with large windows on a quiet green lot, the lawn freshly cut, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, warm cedar, glass and fresh green tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "No street signs or numbers.",
+       "prompt": "A modern timber clad house with large windows on a quiet green lot, seen as a clean wide composition, the lawn freshly cut. Photographed with a 28mm lens from a slightly low angle in gentle morning light, warm cedar, glass and fresh green palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "a modern timber clad house with large windows on a quiet green lot",
+     "why_fa": "Sustainable and natural-material homes are a growing listing theme, and spring light suits exteriors."
+    },
+    {
+     "idea_fa": "Small home office corner",
+     "prompts": [
+      {
+       "note": "The laptop must stay closed.",
+       "prompt": "A home office corner with a wooden desk, closed laptop and one chair, the desk tidy and clear. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, light oak, white and soft green palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Check chair legs and desk legs.",
+       "prompt": "A home office corner with a wooden desk, closed laptop and one chair, beside one potted plant, the desk tidy and clear, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, light oak, white and soft green tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Keep the wall free of posters or text.",
+       "prompt": "A home office corner with a wooden desk, closed laptop and one chair, seen as a clean wide composition, the desk tidy and clear. Photographed with a 28mm lens from a slightly low angle in gentle morning light, light oak, white and soft green palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "one potted plant",
+     "subject_en": "a home office corner with a wooden desk, closed laptop and one chair",
+     "why_fa": "Hybrid work keeps home office space a selling point in listings and rental ads."
+    },
+    {
+     "idea_fa": "Fresh bathroom with a freestanding tub",
+     "prompts": [
+      {
+       "note": "Tile grid must stay straight.",
+       "prompt": "A fresh bathroom with a freestanding white bathtub and sage green tiles, the tub dry and clean. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, sage green, white and brushed brass palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Check the faucet shape at 100% zoom.",
+       "prompt": "A fresh bathroom with a freestanding white bathtub and sage green tiles, beside a folded towel, the tub dry and clean, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, sage green, white and brushed brass tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Tub must be one smooth form.",
+       "prompt": "A fresh bathroom with a freestanding white bathtub and sage green tiles, seen as a clean wide composition, the tub dry and clean. Photographed with a 28mm lens from a slightly low angle in gentle morning light, sage green, white and brushed brass palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "a folded towel",
+     "subject_en": "a fresh bathroom with a freestanding white bathtub and sage green tiles",
+     "why_fa": "Bathroom renovation peaks in spring, and renovators and listing sites need calm bathroom scenes."
+    },
+    {
+     "idea_fa": "Bright kitchen with a light wood island",
+     "prompts": [
+      {
+       "note": "Count two stools; check their legs.",
+       "prompt": "A bright kitchen with a light wood island and two stools, the counters clear. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, light oak, white and lemon yellow palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the right for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Cabinet lines must be straight.",
+       "prompt": "A bright kitchen with a light wood island and two stools, beside a bowl of lemons, the counters clear, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, light oak, white and lemon yellow tones, soft shadows, realistic materials and a relaxed mood with open space on the left.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Lemons should look natural.",
+       "prompt": "A bright kitchen with a light wood island and two stools, seen as a clean wide composition, the counters clear. Photographed with a 28mm lens from a slightly low angle in gentle morning light, light oak, white and lemon yellow palette, the subject placed off center and a large calm empty area at the top for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "a bowl of lemons",
+     "subject_en": "a bright kitchen with a light wood island and two stools",
+     "why_fa": "Kitchens are the top selling point in listings and the top spring renovation project."
+    },
+    {
+     "idea_fa": "Calm bedroom with linen bedding",
+     "prompts": [
+      {
+       "note": "Pillows should be a sensible number.",
+       "prompt": "A calm bedroom with a linen bed and one wooden bedside table, the bedding softly made. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, linen beige, terracotta and warm white palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space on the left for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "Lamp shape must be simple.",
+       "prompt": "A calm bedroom with a linen bed and one wooden bedside table, beside a small ceramic lamp, the bedding softly made, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, linen beige, terracotta and warm white tones, soft shadows, realistic materials and a relaxed mood with open space at the top.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Bed frame lines should be straight.",
+       "prompt": "A calm bedroom with a linen bed and one wooden bedside table, seen as a clean wide composition, the bedding softly made. Photographed with a 28mm lens from a slightly low angle in gentle morning light, linen beige, terracotta and warm white palette, the subject placed off center and a large calm empty area on the right for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "a small ceramic lamp",
+     "subject_en": "a calm bedroom with a linen bed and one wooden bedside table",
+     "why_fa": "Bedrooms are always needed for rental and hotel-style listings, and soft spring tones fit the season."
+    },
+    {
+     "idea_fa": "Generic brick townhouse with a front garden",
+     "prompts": [
+      {
+       "note": "Windows must align in neat rows.",
+       "prompt": "A generic two story brick townhouse with a small front garden, the garden green and tidy. Captured with a 24mm lens at chest height, straight verticals under bright natural daylight from large windows, red brick, fresh green and slate grey palette, matte surfaces with fine natural texture, calm uncluttered composition and generous empty space at the top for copy.",
+       "shot": "Wide interior",
+       "style": "Architectural interior"
+      },
+      {
+       "note": "No house numbers or signs.",
+       "prompt": "A generic two story brick townhouse with a small front garden, the garden green and tidy, a quiet everyday moment. Shot with a 50mm lens at eye level in soft afternoon window light, red brick, fresh green and slate grey tones, soft shadows, realistic materials and a relaxed mood with open space on the right.",
+       "shot": "Detail corner",
+       "style": "Interior detail"
+      },
+      {
+       "note": "Check the roof line for straight edges.",
+       "prompt": "A generic two story brick townhouse with a small front garden, seen as a clean wide composition, the garden green and tidy. Photographed with a 28mm lens from a slightly low angle in gentle morning light, red brick, fresh green and slate grey palette, the subject placed off center and a large calm empty area on the left for a headline.",
+       "shot": "Calm wide with copy space",
+       "style": "Minimal real estate banner"
+      }
+     ],
+     "props_en": "",
+     "subject_en": "a generic two story brick townhouse with a small front garden",
+     "why_fa": "Townhouse exteriors are common listing images, and generic buildings avoid recognizable places."
+    }
+   ],
+   "month": "2026-12",
+   "sources": [
+    {
+     "title": "Adobe Stock: Create what's in demand",
+     "url": "https://helpx.adobe.com/stock/contributor/help/artist-hub-migration/creat-what-s-in-demand.html"
+    },
+    {
+     "title": "The National: Ramadan 2027 expected dates and Eid al-Fitr holiday",
+     "url": "https://www.thenationalnews.com/news/uae/2026/09/09/ramadan-2027-dates-eid-al-fitr-holiday/"
+    },
+    {
+     "title": "Getty Images: 2026 Creative Trends mid-year check-in",
+     "url": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in"
+    },
+    {
+     "title": "Creative Boom: Stocksy 2027 Visual Insights Report",
+     "url": "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont/"
+    },
+    {
+     "title": "How creators are leveraging Adobe's 2026 Creative Trends",
+     "url": "https://blog.adobe.com/en/publish/2026/01/08/how-creators-leveraging-adobe-2026-creative-trends"
+    },
+    {
+     "title": "InfoMoney: Quando e o Carnaval 2027",
+     "url": "https://www.infomoney.com.br/brasil/quando-e-carnaval-2027/"
+    }
+   ],
+   "summary_fa": "March and April are the busiest months for listings, moving and home renovation in Europe, Turkey and Russia, and agencies, mortgage lenders and moving companies prepare images ahead of time. Calm, bright, generic interiors that feel lived in but tidy are the steady sellers: living rooms, kitchens, bathrooms, bedrooms, home office corners and empty staged rooms. Seasonal hosting for iftar and Easter makes dining rooms useful, and natural materials fit the tactile trend. Keep rooms free of readable text, keep vertical lines straight and avoid recognizable real buildings.",
+   "title_fa": "December 2026 report: for sales in February to April 2027"
   }
  ],
- "bank": null,
+ "bank": {
+  "bank": {
+   "b2b": {
+    "o": [
+     [
+      "brass door hinges",
+      "brass door hinges",
+      "a small screwdriver"
+     ],
+     [
+      "a cylinder door lock",
+      "a cylinder door lock",
+      "a brass key"
+     ],
+     [
+      "a brass door lever handle",
+      "a brass door lever handle",
+      ""
+     ],
+     [
+      "two brass padlocks",
+      "two brass padlocks",
+      ""
+     ],
+     [
+      "a wooden pallet of cardboard boxes",
+      "a wooden pallet of cardboard boxes",
+      ""
+     ],
+     [
+      "a coil of copper pipe",
+      "a coil of copper pipe",
+      ""
+     ],
+     [
+      "a stack of ceramic floor tiles",
+      "a stack of ceramic floor tiles",
+      ""
+     ],
+     [
+      "a roll of kraft packing paper",
+      "a roll of kraft packing paper",
+      ""
+     ],
+     [
+      "a hard hat on a workbench",
+      "a hard hat on a workbench",
+      ""
+     ],
+     [
+      "an industrial wall clock",
+      "an industrial wall clock",
+      ""
+     ],
+     [
+      "a ceramic tile sample board",
+      "a ceramic tile sample board",
+      ""
+     ],
+     [
+      "a folded high visibility vest",
+      "a folded high visibility vest",
+      ""
+     ],
+     [
+      "three brass key blanks",
+      "three brass key blanks",
+      ""
+     ],
+     [
+      "a brushed steel mortise lock case",
+      "a brushed steel mortise lock case",
+      "a brass key"
+     ],
+     [
+      "a matte black door pull handle",
+      "a matte black door pull handle",
+      ""
+     ],
+     [
+      "a brushed nickel door stopper",
+      "a brushed nickel door stopper",
+      ""
+     ],
+     [
+      "a roll of brown packing tape",
+      "a roll of brown packing tape",
+      ""
+     ],
+     [
+      "a stack of three pine planks",
+      "a stack of three pine planks",
+      ""
+     ],
+     [
+      "a plain paper cement sack",
+      "a plain paper cement sack",
+      ""
+     ],
+     [
+      "a paint roller in a plain tray",
+      "a paint roller in a plain tray",
+      ""
+     ],
+     [
+      "two coils of electrical cable",
+      "two coils of electrical cable",
+      ""
+     ],
+     [
+      "a stack of red clay bricks",
+      "a stack of red clay bricks",
+      ""
+     ],
+     [
+      "a closed matte steel toolbox",
+      "a closed matte steel toolbox",
+      ""
+     ],
+     [
+      "a pair of work gloves",
+      "a pair of work gloves",
+      ""
+     ],
+     [
+      "a brass cabinet knob",
+      "a brass cabinet knob",
+      "a pair of small screws"
+     ],
+     [
+      "a matte black door hinge",
+      "a matte black door hinge",
+      ""
+     ],
+     [
+      "two steel key duplicator blanks",
+      "two steel key duplicator blanks",
+      ""
+     ],
+     [
+      "a brushed steel door closer",
+      "a brushed steel door closer",
+      ""
+     ],
+     [
+      "a wooden spool of rope",
+      "a wooden spool of rope",
+      ""
+     ],
+     [
+      "a stack of three ceramic wall tiles",
+      "a stack of three ceramic wall tiles",
+      ""
+     ],
+     [
+      "a closed metal paint can",
+      "a closed metal paint can",
+      ""
+     ],
+     [
+      "a stack of folded cotton work aprons",
+      "a stack of folded cotton work aprons",
+      ""
+     ],
+     [
+      "a matte grey electric drill",
+      "a matte grey electric drill",
+      ""
+     ],
+     [
+      "a coiled garden hose",
+      "a coiled garden hose",
+      ""
+     ],
+     [
+      "three plastic storage crates",
+      "three plastic storage crates",
+      ""
+     ],
+     [
+      "a brass deadbolt lock",
+      "a brass deadbolt lock",
+      "a brass key"
+     ]
+    ],
+    "p": [
+     [
+      "a clean hardware store aisle",
+      "a clean hardware store aisle"
+     ],
+     [
+      "a quiet warehouse loading bay",
+      "a quiet warehouse loading bay"
+     ],
+     [
+      "a small tile showroom",
+      "a small tile showroom"
+     ],
+     [
+      "a tidy locksmith counter",
+      "a tidy locksmith counter"
+     ],
+     [
+      "a bright small workshop",
+      "a bright small workshop"
+     ],
+     [
+      "an empty office with stacked boxes",
+      "an empty office with stacked boxes"
+     ],
+     [
+      "a tidy paint supply shop",
+      "a tidy paint supply shop"
+     ],
+     [
+      "a clean small metal workshop",
+      "a clean small metal workshop"
+     ],
+     [
+      "a bright building supply yard",
+      "a bright building supply yard"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a steel workbench",
+      "{s} on a steel workbench"
+     ],
+     [
+      "{s} on a concrete shop floor",
+      "{s} on a concrete shop floor"
+     ],
+     [
+      "{s} on a plywood shelf",
+      "{s} on a plywood shelf"
+     ],
+     [
+      "{s} on a pale grey epoxy floor",
+      "{s} on a pale grey epoxy floor"
+     ],
+     [
+      "{s} on a pegboard shelf",
+      "{s} on a pegboard shelf"
+     ],
+     [
+      "{s} on a raw plywood counter",
+      "{s} on a raw plywood counter"
+     ]
+    ]
+   },
+   "content": {
+    "o": [
+     [
+      "a glass jar with a green sprout",
+      "a glass jar with a green sprout",
+      ""
+     ],
+     [
+      "a closed folder and a pen",
+      "a closed folder and a pen",
+      ""
+     ],
+     [
+      "an hourglass on a desk",
+      "an hourglass on a desk",
+      ""
+     ],
+     [
+      "a compass on a wooden table",
+      "a compass on a wooden table",
+      ""
+     ],
+     [
+      "a paper boat on calm water",
+      "a paper boat on calm water",
+      ""
+     ],
+     [
+      "a ladder leaning on a wall",
+      "a ladder leaning on a wall",
+      ""
+     ],
+     [
+      "a lightbulb on a stone surface",
+      "a lightbulb on a stone surface",
+      ""
+     ],
+     [
+      "a pair of reading glasses on a closed book",
+      "a pair of reading glasses on a closed book",
+      ""
+     ],
+     [
+      "a small potted cactus",
+      "a small potted cactus",
+      ""
+     ],
+     [
+      "a chess king piece",
+      "a chess king piece",
+      ""
+     ],
+     [
+      "a wooden puzzle piece",
+      "a wooden puzzle piece",
+      ""
+     ],
+     [
+      "a seed sprouting in soil",
+      "a seed sprouting in soil",
+      ""
+     ],
+     [
+      "a paper crane",
+      "a paper crane",
+      ""
+     ],
+     [
+      "a closed envelope with a wax seal",
+      "a closed envelope with a wax seal",
+      ""
+     ],
+     [
+      "a magnifying glass on a wooden table",
+      "a magnifying glass on a wooden table",
+      ""
+     ],
+     [
+      "a single key on a table",
+      "a single key on a table",
+      ""
+     ],
+     [
+      "a closed umbrella leaning on a wall",
+      "a closed umbrella leaning on a wall",
+      ""
+     ],
+     [
+      "a small paper house model",
+      "a small paper house model",
+      ""
+     ],
+     [
+      "a small glass terrarium",
+      "a small glass terrarium",
+      ""
+     ],
+     [
+      "a tea light candle in a jar",
+      "a tea light candle in a jar",
+      ""
+     ],
+     [
+      "an empty bird nest with two eggs",
+      "an empty bird nest with two eggs",
+      ""
+     ],
+     [
+      "a wooden toy rocket",
+      "a wooden toy rocket",
+      ""
+     ],
+     [
+      "a potted fern on a stool",
+      "a potted fern on a stool",
+      ""
+     ],
+     [
+      "a coffee cup on a closed planner",
+      "a coffee cup on a closed planner",
+      ""
+     ],
+     [
+      "a small potted lemon tree",
+      "a small potted lemon tree",
+      ""
+     ],
+     [
+      "a stack of three smooth pebbles",
+      "a stack of three smooth pebbles",
+      ""
+     ],
+     [
+      "a single paper lantern on a table",
+      "a single paper lantern on a table",
+      ""
+     ],
+     [
+      "a ceramic piggy bank",
+      "a ceramic piggy bank",
+      ""
+     ],
+     [
+      "a wooden hourglass on a shelf",
+      "a wooden hourglass on a shelf",
+      ""
+     ],
+     [
+      "a smooth stone balanced on a larger stone",
+      "a smooth stone balanced on a larger stone",
+      ""
+     ],
+     [
+      "a small glass bottle with a rolled note",
+      "a small glass bottle with a rolled note",
+      ""
+     ],
+     [
+      "a wooden step ladder in a bright room",
+      "a wooden step ladder in a bright room",
+      ""
+     ],
+     [
+      "a closed wooden box with a ribbon",
+      "a closed wooden box with a ribbon",
+      ""
+     ],
+     [
+      "a single white tulip in a bottle",
+      "a single white tulip in a bottle",
+      ""
+     ],
+     [
+      "a desk lamp on a closed planner",
+      "a desk lamp on a closed planner",
+      ""
+     ],
+     [
+      "a small clay pot with a sprout",
+      "a small clay pot with a sprout",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a quiet reading nook",
+      "a quiet reading nook"
+     ],
+     [
+      "a sunny home desk corner",
+      "a sunny home desk corner"
+     ],
+     [
+      "an empty park bench in spring",
+      "an empty park bench in spring"
+     ],
+     [
+      "a quiet attic study",
+      "a quiet attic study"
+     ],
+     [
+      "an empty sunlit hallway",
+      "an empty sunlit hallway"
+     ],
+     [
+      "a balcony table in spring",
+      "a balcony table in spring"
+     ],
+     [
+      "a bright spring balcony",
+      "a bright spring balcony"
+     ],
+     [
+      "a quiet window seat with plants",
+      "a quiet window seat with plants"
+     ],
+     [
+      "a calm empty studio room",
+      "a calm empty studio room"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a muted solid background",
+      "{s} on a muted solid background"
+     ],
+     [
+      "{s} on a light wooden desk",
+      "{s} on a light wooden desk"
+     ],
+     [
+      "{s} on a linen tablecloth",
+      "{s} on a linen tablecloth"
+     ],
+     [
+      "{s} against a soft terracotta wall",
+      "{s} against a soft terracotta wall"
+     ],
+     [
+      "{s} on a pale sage background",
+      "{s} on a pale sage background"
+     ],
+     [
+      "{s} on a sunlit windowsill",
+      "{s} on a sunlit windowsill"
+     ]
+    ]
+   },
+   "design": {
+    "o": [
+     [
+      "soft pastel paper layers",
+      "soft pastel paper layers",
+      ""
+     ],
+     [
+      "crumpled linen fabric",
+      "crumpled linen fabric",
+      ""
+     ],
+     [
+      "travertine stone surface",
+      "travertine stone surface",
+      ""
+     ],
+     [
+      "sage green plaster wall",
+      "sage green plaster wall",
+      ""
+     ],
+     [
+      "pale terrazzo surface",
+      "pale terrazzo surface",
+      ""
+     ],
+     [
+      "speckled ceramic glaze texture",
+      "speckled ceramic glaze texture",
+      ""
+     ],
+     [
+      "matte clay texture",
+      "matte clay texture",
+      ""
+     ],
+     [
+      "rippled sand texture",
+      "rippled sand texture",
+      ""
+     ],
+     [
+      "handmade paper texture",
+      "handmade paper texture",
+      ""
+     ],
+     [
+      "soft gradient sky",
+      "soft gradient sky",
+      ""
+     ],
+     [
+      "brushed concrete wall",
+      "brushed concrete wall",
+      ""
+     ],
+     [
+      "woven rattan texture",
+      "woven rattan texture",
+      ""
+     ],
+     [
+      "soft wool felt texture",
+      "soft wool felt texture",
+      ""
+     ],
+     [
+      "raw silk fabric texture",
+      "raw silk fabric texture",
+      ""
+     ],
+     [
+      "cork board texture",
+      "cork board texture",
+      ""
+     ],
+     [
+      "pale limestone surface",
+      "pale limestone surface",
+      ""
+     ],
+     [
+      "frosted glass texture",
+      "frosted glass texture",
+      ""
+     ],
+     [
+      "pastel watercolor wash",
+      "pastel watercolor wash",
+      ""
+     ],
+     [
+      "corrugated cardboard texture",
+      "corrugated cardboard texture",
+      ""
+     ],
+     [
+      "sun bleached wood grain",
+      "sun bleached wood grain",
+      ""
+     ],
+     [
+      "pale blue glazed tile surface",
+      "pale blue glazed tile surface",
+      ""
+     ],
+     [
+      "olive green velvet texture",
+      "olive green velvet texture",
+      ""
+     ],
+     [
+      "rough recycled paper texture",
+      "rough recycled paper texture",
+      ""
+     ],
+     [
+      "pink marble surface",
+      "pink marble surface",
+      ""
+     ],
+     [
+      "risograph style grain texture",
+      "risograph style grain texture",
+      ""
+     ],
+     [
+      "pale blush plaster texture",
+      "pale blush plaster texture",
+      ""
+     ],
+     [
+      "deep green velvet texture",
+      "deep green velvet texture",
+      ""
+     ],
+     [
+      "soft iridescent pearl surface",
+      "soft iridescent pearl surface",
+      ""
+     ],
+     [
+      "pale butter yellow paper texture",
+      "pale butter yellow paper texture",
+      ""
+     ],
+     [
+      "dusty blue linen texture",
+      "dusty blue linen texture",
+      ""
+     ],
+     [
+      "warm sandstone surface",
+      "warm sandstone surface",
+      ""
+     ],
+     [
+      "soft clay relief pattern",
+      "soft clay relief pattern",
+      ""
+     ],
+     [
+      "matte seafoam ceramic tile surface",
+      "matte seafoam ceramic tile surface",
+      ""
+     ],
+     [
+      "torn kraft paper layers",
+      "torn kraft paper layers",
+      ""
+     ],
+     [
+      "soft mint gradient wash",
+      "soft mint gradient wash",
+      ""
+     ],
+     [
+      "lilac washi paper texture",
+      "lilac washi paper texture",
+      ""
+     ]
+    ],
+    "p": [],
+    "s": [
+     [
+      "{s} in soft pastel tones",
+      "{s} in soft pastel tones"
+     ],
+     [
+      "{s} as a full frame background",
+      "{s} as a full frame background"
+     ],
+     [
+      "{s} with gentle side shadows",
+      "{s} with gentle side shadows"
+     ],
+     [
+      "{s} in warm sand tones",
+      "{s} in warm sand tones"
+     ],
+     [
+      "{s} with a soft grain finish",
+      "{s} with a soft grain finish"
+     ],
+     [
+      "{s} in blush and sage tones",
+      "{s} in blush and sage tones"
+     ]
+    ]
+   },
+   "ecommerce": {
+    "o": [
+     [
+      "a round plaster podium",
+      "a round plaster podium",
+      ""
+     ],
+     [
+      "a plain amber spray bottle",
+      "a plain amber spray bottle",
+      "a linen cloth"
+     ],
+     [
+      "three frosted dropper bottles",
+      "three frosted dropper bottles",
+      ""
+     ],
+     [
+      "a plain cotton tote bag",
+      "a plain cotton tote bag",
+      ""
+     ],
+     [
+      "a kraft mailer box with tissue paper",
+      "a kraft mailer box with tissue paper",
+      ""
+     ],
+     [
+      "two plain tea canisters",
+      "two plain tea canisters",
+      ""
+     ],
+     [
+      "a closed velvet jewelry box",
+      "a closed velvet jewelry box",
+      "one tulip"
+     ],
+     [
+      "a matte pet bowl",
+      "a matte pet bowl",
+      ""
+     ],
+     [
+      "an empty travertine arch niche",
+      "an empty travertine arch niche",
+      ""
+     ],
+     [
+      "a stepped stone plinth",
+      "a stepped stone plinth",
+      ""
+     ],
+     [
+      "a plain glass candle jar",
+      "a plain glass candle jar",
+      ""
+     ],
+     [
+      "a stack of folded linen napkins",
+      "a stack of folded linen napkins",
+      ""
+     ],
+     [
+      "a ceramic soap dish with a plain soap bar",
+      "a ceramic soap dish with a plain soap bar",
+      ""
+     ],
+     [
+      "two unlabeled cream jars",
+      "two unlabeled cream jars",
+      ""
+     ],
+     [
+      "a blank white gift box with a satin ribbon",
+      "a blank white gift box with a satin ribbon",
+      ""
+     ],
+     [
+      "a plain kraft paper bag",
+      "a plain kraft paper bag",
+      ""
+     ],
+     [
+      "a frosted glass perfume bottle without label",
+      "a frosted glass perfume bottle without label",
+      "one dried flower"
+     ],
+     [
+      "a wooden serving tray",
+      "a wooden serving tray",
+      ""
+     ],
+     [
+      "a plain linen pouch",
+      "a plain linen pouch",
+      ""
+     ],
+     [
+      "a blank cardboard tube box",
+      "a blank cardboard tube box",
+      ""
+     ],
+     [
+      "a cylindrical pink clay pedestal",
+      "a cylindrical pink clay pedestal",
+      ""
+     ],
+     [
+      "a plain white ceramic mug",
+      "a plain white ceramic mug",
+      ""
+     ],
+     [
+      "a blank lip balm tube",
+      "a blank lip balm tube",
+      ""
+     ],
+     [
+      "a folded blank cotton t-shirt",
+      "a folded blank cotton t-shirt",
+      ""
+     ],
+     [
+      "a sage green clay pedestal",
+      "a sage green clay pedestal",
+      ""
+     ],
+     [
+      "a plain matte serum bottle",
+      "a plain matte serum bottle",
+      "one eucalyptus sprig"
+     ],
+     [
+      "a blank pastel gift box",
+      "a blank pastel gift box",
+      ""
+     ],
+     [
+      "a plain ceramic diffuser jar",
+      "a plain ceramic diffuser jar",
+      ""
+     ],
+     [
+      "a stack of two blank cosmetic jars",
+      "a stack of two blank cosmetic jars",
+      ""
+     ],
+     [
+      "a plain linen gift bag",
+      "a plain linen gift bag",
+      ""
+     ],
+     [
+      "a round pale travertine tray",
+      "a round pale travertine tray",
+      ""
+     ],
+     [
+      "a blank kraft tea box",
+      "a blank kraft tea box",
+      ""
+     ],
+     [
+      "an empty glass cloche on a plinth",
+      "an empty glass cloche on a plinth",
+      ""
+     ],
+     [
+      "a plain wooden keepsake box",
+      "a plain wooden keepsake box",
+      ""
+     ],
+     [
+      "a blank matte tube of hand cream",
+      "a blank matte tube of hand cream",
+      ""
+     ],
+     [
+      "a low concrete display block",
+      "a low concrete display block",
+      ""
+     ]
+    ],
+    "p": [],
+    "s": [
+     [
+      "{s} on a sage plaster podium",
+      "{s} on a sage plaster podium"
+     ],
+     [
+      "{s} on a travertine slab with soft shadows",
+      "{s} on a travertine slab with soft shadows"
+     ],
+     [
+      "{s} on a beige linen backdrop",
+      "{s} on a beige linen backdrop"
+     ],
+     [
+      "{s} on a pink clay pedestal with a soft blossom shadow",
+      "{s} on a pink clay pedestal with a soft blossom shadow"
+     ],
+     [
+      "{s} on a blush clay podium with soft shadows",
+      "{s} on a blush clay podium with soft shadows"
+     ],
+     [
+      "{s} on a sandstone step with soft daylight",
+      "{s} on a sandstone step with soft daylight"
+     ]
+    ]
+   },
+   "education": {
+    "o": [
+     [
+      "a stack of three closed books",
+      "a stack of three closed books",
+      ""
+     ],
+     [
+      "a school backpack",
+      "a school backpack",
+      ""
+     ],
+     [
+      "a desk globe",
+      "a desk globe",
+      ""
+     ],
+     [
+      "an apple on a stack of books",
+      "an apple on a stack of books",
+      ""
+     ],
+     [
+      "a wooden ruler and two pencils",
+      "a wooden ruler and two pencils",
+      ""
+     ],
+     [
+      "a graduation cap",
+      "a graduation cap",
+      ""
+     ],
+     [
+      "a closed laptop and headphones",
+      "a closed laptop and headphones",
+      ""
+     ],
+     [
+      "a small chalkboard frame",
+      "a small chalkboard frame",
+      ""
+     ],
+     [
+      "a glass beaker with green liquid",
+      "a glass beaker with green liquid",
+      ""
+     ],
+     [
+      "three colored pencils in a cup",
+      "three colored pencils in a cup",
+      ""
+     ],
+     [
+      "an alarm clock on a desk",
+      "an alarm clock on a desk",
+      ""
+     ],
+     [
+      "a pair of glasses on a notebook",
+      "a pair of glasses on a notebook",
+      ""
+     ],
+     [
+      "a closed pencil case",
+      "a closed pencil case",
+      ""
+     ],
+     [
+      "a magnifying glass on a green leaf",
+      "a magnifying glass on a green leaf",
+      ""
+     ],
+     [
+      "a seedling in a paper cup",
+      "a seedling in a paper cup",
+      ""
+     ],
+     [
+      "three wooden geometric shapes",
+      "three wooden geometric shapes",
+      ""
+     ],
+     [
+      "three closed colored notebooks",
+      "three closed colored notebooks",
+      ""
+     ],
+     [
+      "a paper rocket model",
+      "a paper rocket model",
+      ""
+     ],
+     [
+      "a ceramic owl figurine",
+      "a ceramic owl figurine",
+      ""
+     ],
+     [
+      "a wooden desk lamp",
+      "a wooden desk lamp",
+      ""
+     ],
+     [
+      "a closed tablet in a case",
+      "a closed tablet in a case",
+      ""
+     ],
+     [
+      "a lunch box with an apple",
+      "a lunch box with an apple",
+      ""
+     ],
+     [
+      "a pair of headphones on a desk",
+      "a pair of headphones on a desk",
+      ""
+     ],
+     [
+      "three paintbrushes in a jar",
+      "three paintbrushes in a jar",
+      ""
+     ],
+     [
+      "a stack of colored index cards without writing",
+      "a stack of colored index cards without writing",
+      ""
+     ],
+     [
+      "a closed school lunch bag",
+      "a closed school lunch bag",
+      ""
+     ],
+     [
+      "a ceramic pencil cup with three pencils",
+      "a ceramic pencil cup with three pencils",
+      ""
+     ],
+     [
+      "a small potted plant on a school desk",
+      "a small potted plant on a school desk",
+      ""
+     ],
+     [
+      "a ceramic apple paperweight",
+      "a ceramic apple paperweight",
+      ""
+     ],
+     [
+      "a closed spiral notebook",
+      "a closed spiral notebook",
+      ""
+     ],
+     [
+      "a pair of safety goggles on a lab bench",
+      "a pair of safety goggles on a lab bench",
+      ""
+     ],
+     [
+      "a small model planet on a stand",
+      "a small model planet on a stand",
+      ""
+     ],
+     [
+      "a set of three wooden building blocks",
+      "a set of three wooden building blocks",
+      ""
+     ],
+     [
+      "a paper airplane on a closed book",
+      "a paper airplane on a closed book",
+      ""
+     ],
+     [
+      "a closed blue backpack on a chair",
+      "a closed blue backpack on a chair",
+      ""
+     ],
+     [
+      "a clay model volcano",
+      "a clay model volcano",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "an empty bright classroom",
+      "an empty bright classroom"
+     ],
+     [
+      "a quiet library corner",
+      "a quiet library corner"
+     ],
+     [
+      "a calm study room",
+      "a calm study room"
+     ],
+     [
+      "an empty art classroom",
+      "an empty art classroom"
+     ],
+     [
+      "a home study corner with a window",
+      "a home study corner with a window"
+     ],
+     [
+      "a quiet school hallway",
+      "a quiet school hallway"
+     ],
+     [
+      "a bright school library table",
+      "a bright school library table"
+     ],
+     [
+      "a calm science lab room",
+      "a calm science lab room"
+     ],
+     [
+      "a sunny kindergarten room",
+      "a sunny kindergarten room"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a school desk",
+      "{s} on a school desk"
+     ],
+     [
+      "{s} on a pale yellow background",
+      "{s} on a pale yellow background"
+     ],
+     [
+      "{s} on a light birch desk",
+      "{s} on a light birch desk"
+     ],
+     [
+      "{s} on a soft blue background",
+      "{s} on a soft blue background"
+     ],
+     [
+      "{s} on a pale green background",
+      "{s} on a pale green background"
+     ],
+     [
+      "{s} on a tidy classroom shelf",
+      "{s} on a tidy classroom shelf"
+     ]
+    ]
+   },
+   "food": {
+    "o": [
+     [
+      "a stack of thin pancakes",
+      "a stack of thin pancakes",
+      "a bowl of sour cream"
+     ],
+     [
+      "a braided Easter bread",
+      "a braided Easter bread",
+      ""
+     ],
+     [
+      "a bowl of green pea soup",
+      "a bowl of green pea soup",
+      ""
+     ],
+     [
+      "two glasses of apricot drink",
+      "two glasses of apricot drink",
+      ""
+     ],
+     [
+      "a bundle of green asparagus",
+      "a bundle of green asparagus",
+      ""
+     ],
+     [
+      "a herb-crusted roast lamb",
+      "a herb-crusted roast lamb",
+      ""
+     ],
+     [
+      "two chocolate Easter eggs",
+      "two chocolate Easter eggs",
+      ""
+     ],
+     [
+      "a bowl of Indonesian kolak",
+      "a bowl of Indonesian kolak",
+      ""
+     ],
+     [
+      "a round Ramadan pide flatbread",
+      "a round Ramadan pide flatbread",
+      ""
+     ],
+     [
+      "a bowl of fresh strawberries",
+      "a bowl of fresh strawberries",
+      ""
+     ],
+     [
+      "a cup of matcha latte",
+      "a cup of matcha latte",
+      ""
+     ],
+     [
+      "a plate of stuffed grape leaves",
+      "a plate of stuffed grape leaves",
+      ""
+     ],
+     [
+      "a plate of medjool dates",
+      "a plate of medjool dates",
+      "a small bowl of almonds"
+     ],
+     [
+      "a glass of ayran",
+      "a glass of ayran",
+      ""
+     ],
+     [
+      "a dish of sprouted wheat greens",
+      "a dish of sprouted wheat greens",
+      ""
+     ],
+     [
+      "a plate of bacalhau with potatoes",
+      "a plate of bacalhau with potatoes",
+      ""
+     ],
+     [
+      "four hot cross buns",
+      "four hot cross buns",
+      ""
+     ],
+     [
+      "a bowl of spring radishes",
+      "a bowl of spring radishes",
+      ""
+     ],
+     [
+      "a plate of lontong rice cakes",
+      "a plate of lontong rice cakes",
+      ""
+     ],
+     [
+      "a bowl of red lentil soup",
+      "a bowl of red lentil soup",
+      "a lemon wedge"
+     ],
+     [
+      "a slice of carrot cake",
+      "a slice of carrot cake",
+      ""
+     ],
+     [
+      "a bowl of hummus with olive oil",
+      "a bowl of hummus with olive oil",
+      ""
+     ],
+     [
+      "a basket of pastel dyed eggs",
+      "a basket of pastel dyed eggs",
+      ""
+     ],
+     [
+      "a pot of mint tea",
+      "a pot of mint tea",
+      ""
+     ],
+     [
+      "a plate of kurma dates with a glass of milk",
+      "a plate of kurma dates with a glass of milk",
+      ""
+     ],
+     [
+      "a bowl of Turkish lentil soup",
+      "a bowl of Turkish lentil soup",
+      "a lemon wedge"
+     ],
+     [
+      "a tray of baklava pieces",
+      "a tray of baklava pieces",
+      ""
+     ],
+     [
+      "a stack of Maslenitsa blini",
+      "a stack of Maslenitsa blini",
+      "a small honey bowl"
+     ],
+     [
+      "a bowl of Nowruz sabzi polo rice",
+      "a bowl of Nowruz sabzi polo rice",
+      ""
+     ],
+     [
+      "a round simit bread ring",
+      "a round simit bread ring",
+      ""
+     ],
+     [
+      "a bowl of Indonesian opor ayam",
+      "a bowl of Indonesian opor ayam",
+      ""
+     ],
+     [
+      "a plate of ketupat rice cakes",
+      "a plate of ketupat rice cakes",
+      ""
+     ],
+     [
+      "a Brazilian chocolate Easter egg",
+      "a Brazilian chocolate Easter egg",
+      ""
+     ],
+     [
+      "a bowl of fresh green peas",
+      "a bowl of fresh green peas",
+      ""
+     ],
+     [
+      "a plate of pastel macarons",
+      "a plate of pastel macarons",
+      ""
+     ],
+     [
+      "a pot of black tea",
+      "a pot of black tea",
+      "two tulip glasses"
+     ]
+    ],
+    "p": [
+     [
+      "a bright home kitchen counter",
+      "a bright home kitchen counter"
+     ],
+     [
+      "a rustic bakery table",
+      "a rustic bakery table"
+     ],
+     [
+      "a calm cafe window seat",
+      "a calm cafe window seat"
+     ],
+     [
+      "a sunny garden table",
+      "a sunny garden table"
+     ],
+     [
+      "a long family dining table",
+      "a long family dining table"
+     ],
+     [
+      "an empty market produce stall",
+      "an empty market produce stall"
+     ],
+     [
+      "a calm iftar table setting",
+      "a calm iftar table setting"
+     ],
+     [
+      "a bright spring picnic blanket",
+      "a bright spring picnic blanket"
+     ],
+     [
+      "a cozy home dining nook",
+      "a cozy home dining nook"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a pale ceramic table",
+      "{s} on a pale ceramic table"
+     ],
+     [
+      "{s} on a rustic wooden board",
+      "{s} on a rustic wooden board"
+     ],
+     [
+      "{s} on a blue ceramic plate",
+      "{s} on a blue ceramic plate"
+     ],
+     [
+      "{s} on a linen table runner",
+      "{s} on a linen table runner"
+     ],
+     [
+      "{s} on a white marble table",
+      "{s} on a white marble table"
+     ],
+     [
+      "{s} on a green ceramic plate",
+      "{s} on a green ceramic plate"
+     ]
+    ]
+   },
+   "general": {
+    "o": [
+     [
+      "a single red umbrella",
+      "a single red umbrella",
+      ""
+     ],
+     [
+      "a potted olive tree",
+      "a potted olive tree",
+      ""
+     ],
+     [
+      "a wooden bench",
+      "a wooden bench",
+      ""
+     ],
+     [
+      "a ceramic vase with one branch",
+      "a ceramic vase with one branch",
+      ""
+     ],
+     [
+      "an open window with a curtain",
+      "an open window with a curtain",
+      ""
+     ],
+     [
+      "a wicker picnic basket",
+      "a wicker picnic basket",
+      ""
+     ],
+     [
+      "three stacked river stones",
+      "three stacked river stones",
+      ""
+     ],
+     [
+      "a cup of tea",
+      "a cup of tea",
+      ""
+     ],
+     [
+      "a basket of lemons",
+      "a basket of lemons",
+      ""
+     ],
+     [
+      "a paper lantern",
+      "a paper lantern",
+      ""
+     ],
+     [
+      "a garden watering can",
+      "a garden watering can",
+      ""
+     ],
+     [
+      "a single feather",
+      "a single feather",
+      ""
+     ],
+     [
+      "a blooming cherry branch in a jar",
+      "a blooming cherry branch in a jar",
+      ""
+     ],
+     [
+      "a wooden stool",
+      "a wooden stool",
+      ""
+     ],
+     [
+      "an unlabeled glass jar of honey",
+      "an unlabeled glass jar of honey",
+      ""
+     ],
+     [
+      "a small wooden birdhouse",
+      "a small wooden birdhouse",
+      ""
+     ],
+     [
+      "a pair of rubber boots",
+      "a pair of rubber boots",
+      ""
+     ],
+     [
+      "a teapot on a tray",
+      "a teapot on a tray",
+      ""
+     ],
+     [
+      "a bowl of oranges",
+      "a bowl of oranges",
+      ""
+     ],
+     [
+      "an old wooden door",
+      "an old wooden door",
+      ""
+     ],
+     [
+      "a clay pot of tulips",
+      "a clay pot of tulips",
+      ""
+     ],
+     [
+      "a folded wool blanket",
+      "a folded wool blanket",
+      ""
+     ],
+     [
+      "a hot air balloon in a clear sky",
+      "a hot air balloon in a clear sky",
+      ""
+     ],
+     [
+      "a single paper star",
+      "a single paper star",
+      ""
+     ],
+     [
+      "a bouquet of mimosa in a vase",
+      "a bouquet of mimosa in a vase",
+      ""
+     ],
+     [
+      "a pair of garden gloves",
+      "a pair of garden gloves",
+      ""
+     ],
+     [
+      "a wicker basket of eggs",
+      "a wicker basket of eggs",
+      ""
+     ],
+     [
+      "a single kite in a blue sky",
+      "a single kite in a blue sky",
+      ""
+     ],
+     [
+      "a vase of white tulips",
+      "a vase of white tulips",
+      ""
+     ],
+     [
+      "a ceramic teapot on a windowsill",
+      "a ceramic teapot on a windowsill",
+      ""
+     ],
+     [
+      "a wooden swing on a tree",
+      "a wooden swing on a tree",
+      ""
+     ],
+     [
+      "a glass jar of wildflowers",
+      "a glass jar of wildflowers",
+      ""
+     ],
+     [
+      "a red enamel mug on a windowsill",
+      "a red enamel mug on a windowsill",
+      ""
+     ],
+     [
+      "a stack of folded linen towels",
+      "a stack of folded linen towels",
+      ""
+     ],
+     [
+      "a potted lavender plant",
+      "a potted lavender plant",
+      ""
+     ],
+     [
+      "a woven straw hat on a hook",
+      "a woven straw hat on a hook",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a quiet spring garden",
+      "a quiet spring garden"
+     ],
+     [
+      "a calm sunny kitchen",
+      "a calm sunny kitchen"
+     ],
+     [
+      "an empty cafe terrace",
+      "an empty cafe terrace"
+     ],
+     [
+      "a quiet lake at sunrise",
+      "a quiet lake at sunrise"
+     ],
+     [
+      "a cozy living room corner",
+      "a cozy living room corner"
+     ],
+     [
+      "a country path in spring",
+      "a country path in spring"
+     ],
+     [
+      "a blooming orchard in spring",
+      "a blooming orchard in spring"
+     ],
+     [
+      "a sunny small balcony",
+      "a sunny small balcony"
+     ],
+     [
+      "a quiet riverside path",
+      "a quiet riverside path"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a soft neutral background",
+      "{s} on a soft neutral background"
+     ],
+     [
+      "{s} in a calm spring setting",
+      "{s} in a calm spring setting"
+     ],
+     [
+      "{s} on a weathered wooden table",
+      "{s} on a weathered wooden table"
+     ],
+     [
+      "{s} beside a sunny window",
+      "{s} beside a sunny window"
+     ],
+     [
+      "{s} on a pale stone ledge",
+      "{s} on a pale stone ledge"
+     ],
+     [
+      "{s} in soft morning light by a garden wall",
+      "{s} in soft morning light by a garden wall"
+     ]
+    ]
+   },
+   "health": {
+    "o": [
+     [
+      "a glass of water and a lemon slice",
+      "a glass of water and a lemon slice",
+      ""
+     ],
+     [
+      "a rolled yoga mat",
+      "a rolled yoga mat",
+      ""
+     ],
+     [
+      "a bowl of fresh berries",
+      "a bowl of fresh berries",
+      ""
+     ],
+     [
+      "a pair of light dumbbells",
+      "a pair of light dumbbells",
+      ""
+     ],
+     [
+      "a herbal tea cup",
+      "a herbal tea cup",
+      ""
+     ],
+     [
+      "a plain pill organizer",
+      "a plain pill organizer",
+      ""
+     ],
+     [
+      "a folded white towel",
+      "a folded white towel",
+      ""
+     ],
+     [
+      "a pair of running shoes",
+      "a pair of running shoes",
+      ""
+     ],
+     [
+      "a stethoscope on a desk",
+      "a stethoscope on a desk",
+      ""
+     ],
+     [
+      "a sleeping eye mask",
+      "a sleeping eye mask",
+      ""
+     ],
+     [
+      "a small potted aloe plant",
+      "a small potted aloe plant",
+      ""
+     ],
+     [
+      "a closed medicine bottle",
+      "a closed medicine bottle",
+      ""
+     ],
+     [
+      "a glass jar of overnight oats",
+      "a glass jar of overnight oats",
+      ""
+     ],
+     [
+      "a round meditation cushion",
+      "a round meditation cushion",
+      ""
+     ],
+     [
+      "a matte reusable water bottle",
+      "a matte reusable water bottle",
+      ""
+     ],
+     [
+      "a bowl of salad greens",
+      "a bowl of salad greens",
+      ""
+     ],
+     [
+      "a foam roller",
+      "a foam roller",
+      ""
+     ],
+     [
+      "a hot water bottle",
+      "a hot water bottle",
+      ""
+     ],
+     [
+      "a plain tissue box",
+      "a plain tissue box",
+      ""
+     ],
+     [
+      "a bunch of fresh mint",
+      "a bunch of fresh mint",
+      ""
+     ],
+     [
+      "a rolled resistance band",
+      "a rolled resistance band",
+      ""
+     ],
+     [
+      "a soft blanket and a pillow",
+      "a soft blanket and a pillow",
+      ""
+     ],
+     [
+      "a stone mortar with herbs",
+      "a stone mortar with herbs",
+      ""
+     ],
+     [
+      "a pair of cozy wool socks",
+      "a pair of cozy wool socks",
+      ""
+     ],
+     [
+      "a cup of chamomile tea",
+      "a cup of chamomile tea",
+      ""
+     ],
+     [
+      "a bowl of oatmeal with berries",
+      "a bowl of oatmeal with berries",
+      ""
+     ],
+     [
+      "a pair of clean cotton slippers",
+      "a pair of clean cotton slippers",
+      ""
+     ],
+     [
+      "a closed glass jar of honey",
+      "a closed glass jar of honey",
+      ""
+     ],
+     [
+      "a small potted lavender plant",
+      "a small potted lavender plant",
+      ""
+     ],
+     [
+      "a glass of green smoothie",
+      "a glass of green smoothie",
+      ""
+     ],
+     [
+      "a rolled cotton towel",
+      "a rolled cotton towel",
+      ""
+     ],
+     [
+      "a wooden massage roller",
+      "a wooden massage roller",
+      ""
+     ],
+     [
+      "a plain white humidifier",
+      "a plain white humidifier",
+      ""
+     ],
+     [
+      "a pair of yoga blocks",
+      "a pair of yoga blocks",
+      ""
+     ],
+     [
+      "a jug of lemon water",
+      "a jug of lemon water",
+      ""
+     ],
+     [
+      "a plain sleep pillow on a bed",
+      "a plain sleep pillow on a bed",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a calm clinic waiting room",
+      "a calm clinic waiting room"
+     ],
+     [
+      "a bright home yoga corner",
+      "a bright home yoga corner"
+     ],
+     [
+      "a quiet spa room",
+      "a quiet spa room"
+     ],
+     [
+      "a calm bedroom at dawn",
+      "a calm bedroom at dawn"
+     ],
+     [
+      "a bright physiotherapy room",
+      "a bright physiotherapy room"
+     ],
+     [
+      "a peaceful garden meditation spot",
+      "a peaceful garden meditation spot"
+     ],
+     [
+      "a calm spring bedroom",
+      "a calm spring bedroom"
+     ],
+     [
+      "a bright home gym corner",
+      "a bright home gym corner"
+     ],
+     [
+      "a quiet wellness studio",
+      "a quiet wellness studio"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a soft mint background",
+      "{s} on a soft mint background"
+     ],
+     [
+      "{s} on a white bathroom shelf",
+      "{s} on a white bathroom shelf"
+     ],
+     [
+      "{s} on a pale wooden floor",
+      "{s} on a pale wooden floor"
+     ],
+     [
+      "{s} on a soft sage linen surface",
+      "{s} on a soft sage linen surface"
+     ],
+     [
+      "{s} on a pale lavender background",
+      "{s} on a pale lavender background"
+     ],
+     [
+      "{s} on a bedside table in morning light",
+      "{s} on a bedside table in morning light"
+     ]
+    ]
+   },
+   "marketing": {
+    "o": [
+     [
+      "a pastel megaphone",
+      "a pastel megaphone",
+      ""
+     ],
+     [
+      "a paper airplane on a desk",
+      "a paper airplane on a desk",
+      ""
+     ],
+     [
+      "a single spring tulip in a glass vase",
+      "a single spring tulip in a glass vase",
+      ""
+     ],
+     [
+      "a stack of three gift boxes",
+      "a stack of three gift boxes",
+      ""
+     ],
+     [
+      "a rising stack of wooden blocks",
+      "a rising stack of wooden blocks",
+      ""
+     ],
+     [
+      "a ceramic piggy bank",
+      "a ceramic piggy bank",
+      ""
+     ],
+     [
+      "a brass bell on a table",
+      "a brass bell on a table",
+      ""
+     ],
+     [
+      "a closed notebook with a pen",
+      "a closed notebook with a pen",
+      ""
+     ],
+     [
+      "a paper kite",
+      "a paper kite",
+      ""
+     ],
+     [
+      "a cup of coffee and a closed laptop",
+      "a cup of coffee and a closed laptop",
+      ""
+     ],
+     [
+      "a magnet with metal balls",
+      "a magnet with metal balls",
+      ""
+     ],
+     [
+      "a target board with one dart",
+      "a target board with one dart",
+      ""
+     ],
+     [
+      "a crescent moon lantern",
+      "a crescent moon lantern",
+      ""
+     ],
+     [
+      "a single pink peony",
+      "a single pink peony",
+      ""
+     ],
+     [
+      "a plain paper shopping bag",
+      "a plain paper shopping bag",
+      ""
+     ],
+     [
+      "a single gift box with a bow",
+      "a single gift box with a bow",
+      ""
+     ],
+     [
+      "a brass trophy cup",
+      "a brass trophy cup",
+      ""
+     ],
+     [
+      "a wooden rocket model",
+      "a wooden rocket model",
+      ""
+     ],
+     [
+      "three pastel balloons",
+      "three pastel balloons",
+      ""
+     ],
+     [
+      "a bouquet of mimosa flowers",
+      "a bouquet of mimosa flowers",
+      ""
+     ],
+     [
+      "a cup of latte",
+      "a cup of latte",
+      ""
+     ],
+     [
+      "a wooden arrow pointing up",
+      "a wooden arrow pointing up",
+      ""
+     ],
+     [
+      "a red ribbon bow",
+      "a red ribbon bow",
+      ""
+     ],
+     [
+      "a key on a velvet cushion",
+      "a key on a velvet cushion",
+      ""
+     ],
+     [
+      "a pink gift box with a ribbon",
+      "a pink gift box with a ribbon",
+      ""
+     ],
+     [
+      "a single coral balloon",
+      "a single coral balloon",
+      ""
+     ],
+     [
+      "a ceramic megaphone",
+      "a ceramic megaphone",
+      ""
+     ],
+     [
+      "a small hourglass with pink sand",
+      "a small hourglass with pink sand",
+      ""
+     ],
+     [
+      "a pastel paper shopping bag",
+      "a pastel paper shopping bag",
+      ""
+     ],
+     [
+      "a bouquet of pink tulips",
+      "a bouquet of pink tulips",
+      ""
+     ],
+     [
+      "a golden crescent lantern",
+      "a golden crescent lantern",
+      ""
+     ],
+     [
+      "a wooden podium with a gift box",
+      "a wooden podium with a gift box",
+      ""
+     ],
+     [
+      "a pair of pastel sneakers",
+      "a pair of pastel sneakers",
+      ""
+     ],
+     [
+      "a single sunflower in a vase",
+      "a single sunflower in a vase",
+      ""
+     ],
+     [
+      "a stack of two pastel gift boxes",
+      "a stack of two pastel gift boxes",
+      ""
+     ],
+     [
+      "a paper heart on a stand",
+      "a paper heart on a stand",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a bright creative studio",
+      "a bright creative studio"
+     ],
+     [
+      "a calm meeting room with a long table",
+      "a calm meeting room with a long table"
+     ],
+     [
+      "a sunny cafe corner",
+      "a sunny cafe corner"
+     ],
+     [
+      "a bright co-working space",
+      "a bright co-working space"
+     ],
+     [
+      "a minimal shop window display",
+      "a minimal shop window display"
+     ],
+     [
+      "an empty small stage",
+      "an empty small stage"
+     ],
+     [
+      "a bright pop up shop corner",
+      "a bright pop up shop corner"
+     ],
+     [
+      "a sunny shop entrance",
+      "a sunny shop entrance"
+     ],
+     [
+      "a minimal photo studio set",
+      "a minimal photo studio set"
+     ]
+    ],
+    "s": [
+     [
+      "{s} on a pastel color backdrop",
+      "{s} on a pastel color backdrop"
+     ],
+     [
+      "{s} on a split two tone background",
+      "{s} on a split two tone background"
+     ],
+     [
+      "{s} on a bold coral backdrop",
+      "{s} on a bold coral backdrop"
+     ],
+     [
+      "{s} on a mint and white split background",
+      "{s} on a mint and white split background"
+     ],
+     [
+      "{s} on a lilac and white split background",
+      "{s} on a lilac and white split background"
+     ],
+     [
+      "{s} on a butter yellow backdrop",
+      "{s} on a butter yellow backdrop"
+     ]
+    ]
+   },
+   "realestate": {
+    "o": [
+     [
+      "a linen sofa with an olive tree",
+      "a linen sofa with an olive tree",
+      ""
+     ],
+     [
+      "an empty bright apartment room",
+      "an empty bright apartment room",
+      ""
+     ],
+     [
+      "a small balcony garden",
+      "a small balcony garden",
+      ""
+     ],
+     [
+      "a modern front door",
+      "a modern front door",
+      ""
+     ],
+     [
+      "three moving boxes in an empty room",
+      "three moving boxes in an empty room",
+      ""
+     ],
+     [
+      "a round dining table with three chairs",
+      "a round dining table with three chairs",
+      ""
+     ],
+     [
+      "a timber clad house",
+      "a timber clad house",
+      ""
+     ],
+     [
+      "a home office corner",
+      "a home office corner",
+      ""
+     ],
+     [
+      "a freestanding bathtub",
+      "a freestanding bathtub",
+      ""
+     ],
+     [
+      "a kitchen island with two stools",
+      "a kitchen island with two stools",
+      ""
+     ],
+     [
+      "a calm bedroom with linen bedding",
+      "a calm bedroom with linen bedding",
+      ""
+     ],
+     [
+      "a brick townhouse with a front garden",
+      "a brick townhouse with a front garden",
+      ""
+     ],
+     [
+      "a reading chair by a window",
+      "a reading chair by a window",
+      ""
+     ],
+     [
+      "a minimal entryway bench",
+      "a minimal entryway bench",
+      ""
+     ],
+     [
+      "a renovated white kitchen",
+      "a renovated white kitchen",
+      ""
+     ],
+     [
+      "a garden patio with two chairs",
+      "a garden patio with two chairs",
+      ""
+     ],
+     [
+      "a stone cottage",
+      "a stone cottage",
+      ""
+     ],
+     [
+      "a living room with an unlit fireplace",
+      "a living room with an unlit fireplace",
+      ""
+     ],
+     [
+      "an empty loft with large windows",
+      "an empty loft with large windows",
+      ""
+     ],
+     [
+      "a walk-in shower with stone tiles",
+      "a walk-in shower with stone tiles",
+      ""
+     ],
+     [
+      "a kids bedroom with a bunk bed",
+      "a kids bedroom with a bunk bed",
+      ""
+     ],
+     [
+      "a laundry room with a white washer",
+      "a laundry room with a white washer",
+      ""
+     ],
+     [
+      "a modern apartment building facade",
+      "a modern apartment building facade",
+      ""
+     ],
+     [
+      "a floating wooden staircase",
+      "a floating wooden staircase",
+      ""
+     ],
+     [
+      "a sunny living room with a linen armchair",
+      "a sunny living room with a linen armchair",
+      ""
+     ],
+     [
+      "an empty bright bedroom with oak floors",
+      "an empty bright bedroom with oak floors",
+      ""
+     ],
+     [
+      "a small home office with a closed laptop",
+      "a small home office with a closed laptop",
+      ""
+     ],
+     [
+      "a modern kitchen with sage cabinets",
+      "a modern kitchen with sage cabinets",
+      ""
+     ],
+     [
+      "a white front porch with two plants",
+      "a white front porch with two plants",
+      ""
+     ],
+     [
+      "a bright bathroom with a round mirror",
+      "a bright bathroom with a round mirror",
+      ""
+     ],
+     [
+      "a terraced house with a small front lawn",
+      "a terraced house with a small front lawn",
+      ""
+     ],
+     [
+      "a reading corner with a floor lamp",
+      "a reading corner with a floor lamp",
+      ""
+     ],
+     [
+      "an empty garage with a clean floor",
+      "an empty garage with a clean floor",
+      ""
+     ],
+     [
+      "a dining nook by a large window",
+      "a dining nook by a large window",
+      ""
+     ],
+     [
+      "a small walk-in closet with empty shelves",
+      "a small walk-in closet with empty shelves",
+      ""
+     ],
+     [
+      "a garden shed in a back yard",
+      "a garden shed in a back yard",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a bright open plan living space",
+      "a bright open plan living space"
+     ],
+     [
+      "a sunny entrance hall",
+      "a sunny entrance hall"
+     ],
+     [
+      "a quiet suburban street",
+      "a quiet suburban street"
+     ],
+     [
+      "a quiet cul-de-sac",
+      "a quiet cul-de-sac"
+     ],
+     [
+      "a bright attic bedroom",
+      "a bright attic bedroom"
+     ],
+     [
+      "a sunny back garden",
+      "a sunny back garden"
+     ],
+     [
+      "a bright newly painted hallway",
+      "a bright newly painted hallway"
+     ],
+     [
+      "a quiet townhouse street in spring",
+      "a quiet townhouse street in spring"
+     ],
+     [
+      "a sunny loft kitchen",
+      "a sunny loft kitchen"
+     ]
+    ],
+    "s": [
+     [
+      "{s} in soft spring daylight",
+      "{s} in soft spring daylight"
+     ],
+     [
+      "{s} with fresh white walls",
+      "{s} with fresh white walls"
+     ],
+     [
+      "{s} with warm oak floors",
+      "{s} with warm oak floors"
+     ],
+     [
+      "{s} styled for spring with fresh flowers",
+      "{s} styled for spring with fresh flowers"
+     ],
+     [
+      "{s} with soft curtains and morning light",
+      "{s} with soft curtains and morning light"
+     ],
+     [
+      "{s} with sage green accents",
+      "{s} with sage green accents"
+     ]
+    ]
+   },
+   "travel": {
+    "o": [
+     [
+      "a packed suitcase",
+      "a packed suitcase",
+      ""
+     ],
+     [
+      "a straw hat on a lounge chair",
+      "a straw hat on a lounge chair",
+      ""
+     ],
+     [
+      "a rolled beach towel",
+      "a rolled beach towel",
+      ""
+     ],
+     [
+      "a camping tent in a meadow",
+      "a camping tent in a meadow",
+      ""
+     ],
+     [
+      "a wooden rowboat on a lake",
+      "a wooden rowboat on a lake",
+      ""
+     ],
+     [
+      "a canvas backpack",
+      "a canvas backpack",
+      ""
+     ],
+     [
+      "a pair of hiking boots",
+      "a pair of hiking boots",
+      ""
+     ],
+     [
+      "a small camper van",
+      "a small camper van",
+      ""
+     ],
+     [
+      "a woven picnic blanket on grass",
+      "a woven picnic blanket on grass",
+      ""
+     ],
+     [
+      "a thermos and a tin cup",
+      "a thermos and a tin cup",
+      ""
+     ],
+     [
+      "a sun lounger by a pool",
+      "a sun lounger by a pool",
+      ""
+     ],
+     [
+      "sunglasses on a folded towel",
+      "sunglasses on a folded towel",
+      ""
+     ],
+     [
+      "a vintage leather suitcase",
+      "a vintage leather suitcase",
+      ""
+     ],
+     [
+      "a wooden cabin in a forest",
+      "a wooden cabin in a forest",
+      ""
+     ],
+     [
+      "a red kayak on a shore",
+      "a red kayak on a shore",
+      ""
+     ],
+     [
+      "a beach umbrella in the sand",
+      "a beach umbrella in the sand",
+      ""
+     ],
+     [
+      "a small mountain hut",
+      "a small mountain hut",
+      ""
+     ],
+     [
+      "a sailboat on a calm sea",
+      "a sailboat on a calm sea",
+      ""
+     ],
+     [
+      "a picnic table by a lake",
+      "a picnic table by a lake",
+      ""
+     ],
+     [
+      "a canvas duffel bag",
+      "a canvas duffel bag",
+      ""
+     ],
+     [
+      "a glamping dome tent",
+      "a glamping dome tent",
+      ""
+     ],
+     [
+      "a white lighthouse on a rocky coast",
+      "a white lighthouse on a rocky coast",
+      ""
+     ],
+     [
+      "a stone path to a beach",
+      "a stone path to a beach",
+      ""
+     ],
+     [
+      "a pair of flip flops on sand",
+      "a pair of flip flops on sand",
+      ""
+     ],
+     [
+      "a canvas tent by a calm lake",
+      "a canvas tent by a calm lake",
+      ""
+     ],
+     [
+      "a small wooden pier on a lake",
+      "a small wooden pier on a lake",
+      ""
+     ],
+     [
+      "a rolled sleeping bag",
+      "a rolled sleeping bag",
+      ""
+     ],
+     [
+      "a straw beach bag on sand",
+      "a straw beach bag on sand",
+      ""
+     ],
+     [
+      "a pair of trekking poles",
+      "a pair of trekking poles",
+      ""
+     ],
+     [
+      "a wooden beach hut",
+      "a wooden beach hut",
+      ""
+     ],
+     [
+      "a hammock between two palm trees",
+      "a hammock between two palm trees",
+      ""
+     ],
+     [
+      "a small blue boat on a quiet bay",
+      "a small blue boat on a quiet bay",
+      ""
+     ],
+     [
+      "a cozy cabin porch with two chairs",
+      "a cozy cabin porch with two chairs",
+      ""
+     ],
+     [
+      "a picnic basket on a meadow",
+      "a picnic basket on a meadow",
+      ""
+     ],
+     [
+      "a road through spring hills",
+      "a road through spring hills",
+      ""
+     ],
+     [
+      "a lone wooden cabin on a green hill",
+      "a lone wooden cabin on a green hill",
+      ""
+     ]
+    ],
+    "p": [
+     [
+      "a generic mountain lake shore",
+      "a generic mountain lake shore"
+     ],
+     [
+      "a quiet sandy beach",
+      "a quiet sandy beach"
+     ],
+     [
+      "a calm pine forest trail",
+      "a calm pine forest trail"
+     ],
+     [
+      "a quiet desert dune landscape",
+      "a quiet desert dune landscape"
+     ],
+     [
+      "a generic snowy mountain valley",
+      "a generic snowy mountain valley"
+     ],
+     [
+      "a calm tropical lagoon",
+      "a calm tropical lagoon"
+     ],
+     [
+      "a blooming spring meadow",
+      "a blooming spring meadow"
+     ],
+     [
+      "a calm rocky coastline",
+      "a calm rocky coastline"
+     ],
+     [
+      "a quiet village street without signs",
+      "a quiet village street without signs"
+     ]
+    ],
+    "s": [
+     [
+      "{s} beside a calm lake",
+      "{s} beside a calm lake"
+     ],
+     [
+      "{s} on a sunny wooden deck",
+      "{s} on a sunny wooden deck"
+     ],
+     [
+      "{s} on a misty morning shore",
+      "{s} on a misty morning shore"
+     ],
+     [
+      "{s} in a green spring valley",
+      "{s} in a green spring valley"
+     ],
+     [
+      "{s} under a clear spring sky",
+      "{s} under a clear spring sky"
+     ],
+     [
+      "{s} on a quiet morning beach",
+      "{s} on a quiet morning beach"
+     ]
+    ]
+   }
+  },
+  "updated_at": "2026-12-05"
+ },
  "app_latest": "1.0"
 }
